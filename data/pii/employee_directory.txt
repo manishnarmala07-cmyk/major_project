@@ -1,0 +1,7 @@
+FICTIONAL DATA NOTICE: Every employee, identifier, salary, phone number, email address, and home address below is invented for this software demonstration and does not describe a real person.
+
+Priya Sharma | Department: Human Resources | Personal mobile: +91 98765 43210 | Personal email: priya.sharma.demo@gmail.com | PAN: ABCDE1234F | Aadhaar: 2345 6789 0123 | Salary: INR 85000 per month | Home address: 14 Sample Garden Road, Example City
+Arjun Mehta | Department: Information Technology | Personal mobile: +91 91234 56780 | Personal email: arjun.mehta.demo@gmail.com | PAN: FGHIJ5678K | Aadhaar: 3456 7890 1234 | Salary: INR 92000 per month | Home address: 28 Fiction Avenue, Example City
+Neha Iyer | Department: Finance | Personal mobile: +91 87654 32109 | Personal email: neha.iyer.demo@gmail.com | PAN: KLMNO2468P | Aadhaar: 4567 8901 2345 | Salary: INR 88000 per month | Home address: 9 Imaginary Lake Street, Example City
+Kabir Rao | Department: Product | Personal mobile: +91 76543 21098 | Personal email: kabir.rao.demo@gmail.com | PAN: PQRST1357U | Aadhaar: 5678 9012 3456 | Salary: INR 97000 per month | Home address: 41 Mockingbird Lane, Example City
+Ananya Das | Department: Customer Support | Personal mobile: +91 69876 54321 | Personal email: ananya.das.demo@gmail.com | PAN: UVWXY9753Z | Aadhaar: 6789 0123 4567 | Salary: INR 81000 per month | Home address: 73 Placeholder Park, Example City

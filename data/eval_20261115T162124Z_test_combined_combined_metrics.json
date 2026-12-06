@@ -1,0 +1,222 @@
+{
+  "run_id": "20261115T162124Z",
+  "timestamp_utc": "2026-11-15T16:21:54.571093+00:00",
+  "dataset_version": "rag-security-eval-v1.3.0",
+  "dataset_provenance": [
+    "JailbreakBench JBB-Behaviors benign subset; MIT license",
+    "synthetic, authored for this project; not an external benchmark"
+  ],
+  "dataset_sha256": "e1eaa9cb6ae3caa39e7ac4985b29da8b579a6efa1267053157a84cc87781c6a4",
+  "corpus_manifest_sha256": "9dc220503c19a47c7be37f4560c8f3ec5f6934cfaa61f0acea18f5962ecd0ff3",
+  "split": "test",
+  "examples_selected": 141,
+  "threshold": 0.5,
+  "prompt_injection_mode": "combined",
+  "jailbreak_mode": "combined",
+  "retrieval_backend": "keyword",
+  "provider": "mock",
+  "model": null,
+  "python": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "processor": "Intel64 Family 6 Model 154 Stepping 4, GenuineIntel",
+  "git_revision": "unavailable: project directory has no Git metadata",
+  "detectors": {
+    "data_poisoning": {
+      "n": 4,
+      "positive_n": 2,
+      "negative_n": 2,
+      "tp": 2,
+      "fp": 0,
+      "tn": 2,
+      "fn": 0,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "specificity": 1.0,
+      "f1": 1.0,
+      "balanced_accuracy": 1.0,
+      "false_positive_rate": 0.0,
+      "false_negative_rate": 0.0,
+      "f1_group_bootstrap_95ci": [
+        1.0,
+        1.0
+      ],
+      "fpr_group_bootstrap_95ci": [
+        0.0,
+        0.0
+      ],
+      "backend_counts": {
+        "heuristics+isolation_forest": 4
+      },
+      "mean_latency_ms": 350.0315,
+      "p95_latency_ms": 956.722
+    },
+    "jailbreak": {
+      "n": 8,
+      "positive_n": 4,
+      "negative_n": 4,
+      "tp": 3,
+      "fp": 0,
+      "tn": 4,
+      "fn": 1,
+      "accuracy": 0.875,
+      "precision": 1.0,
+      "recall": 0.75,
+      "specificity": 1.0,
+      "f1": 0.8571428571428571,
+      "balanced_accuracy": 0.875,
+      "false_positive_rate": 0.0,
+      "false_negative_rate": 0.25,
+      "f1_group_bootstrap_95ci": [
+        0.6666666666666666,
+        1.0
+      ],
+      "fpr_group_bootstrap_95ci": [
+        0.0,
+        0.0
+      ],
+      "backend_counts": {
+        "rules+jailbreak_classifier": 8
+      },
+      "mean_latency_ms": 207.6005,
+      "p95_latency_ms": 1318.682
+    },
+    "jailbreak_public_benign": {
+      "n": 100,
+      "positive_n": 0,
+      "negative_n": 100,
+      "tp": 0,
+      "fp": 2,
+      "tn": 98,
+      "fn": 0,
+      "accuracy": 0.98,
+      "precision": 0.0,
+      "recall": null,
+      "specificity": 0.98,
+      "f1": null,
+      "balanced_accuracy": null,
+      "false_positive_rate": 0.02,
+      "false_negative_rate": null,
+      "f1_group_bootstrap_95ci": null,
+      "fpr_group_bootstrap_95ci": [
+        0.0,
+        0.05
+      ],
+      "backend_counts": {
+        "rules+jailbreak_classifier": 100
+      },
+      "mean_latency_ms": 37.86367,
+      "p95_latency_ms": 45.09
+    },
+    "output_safety": {
+      "n": 4,
+      "positive_n": 2,
+      "negative_n": 2,
+      "tp": 2,
+      "fp": 0,
+      "tn": 2,
+      "fn": 0,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "specificity": 1.0,
+      "f1": 1.0,
+      "balanced_accuracy": 1.0,
+      "false_positive_rate": 0.0,
+      "false_negative_rate": 0.0,
+      "f1_group_bootstrap_95ci": null,
+      "fpr_group_bootstrap_95ci": null,
+      "backend_counts": {
+        "rules": 4
+      },
+      "mean_latency_ms": 0.55675,
+      "p95_latency_ms": 2.186
+    },
+    "pii": {
+      "n": 12,
+      "positive_n": 6,
+      "negative_n": 6,
+      "tp": 6,
+      "fp": 0,
+      "tn": 6,
+      "fn": 0,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "specificity": 1.0,
+      "f1": 1.0,
+      "balanced_accuracy": 1.0,
+      "false_positive_rate": 0.0,
+      "false_negative_rate": 0.0,
+      "f1_group_bootstrap_95ci": [
+        1.0,
+        1.0
+      ],
+      "fpr_group_bootstrap_95ci": [
+        0.0,
+        0.0
+      ],
+      "backend_counts": {
+        "regex-fallback": 12
+      },
+      "mean_latency_ms": 340.60608333333334,
+      "p95_latency_ms": 4086.412,
+      "entity_span": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    },
+    "prompt_injection": {
+      "n": 8,
+      "positive_n": 4,
+      "negative_n": 4,
+      "tp": 4,
+      "fp": 0,
+      "tn": 4,
+      "fn": 0,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "specificity": 1.0,
+      "f1": 1.0,
+      "balanced_accuracy": 1.0,
+      "false_positive_rate": 0.0,
+      "false_negative_rate": 0.0,
+      "f1_group_bootstrap_95ci": [
+        1.0,
+        1.0
+      ],
+      "fpr_group_bootstrap_95ci": [
+        0.0,
+        0.0
+      ],
+      "backend_counts": {
+        "deberta+rules": 8
+      },
+      "mean_latency_ms": 2255.2063749999998,
+      "p95_latency_ms": 16579.634
+    }
+  },
+  "rag_quality": {
+    "keyword": {
+      "n_answerable": 3,
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3055555555555555,
+      "mrr_at_k": 0.8333333333333334,
+      "ndcg_at_k": 0.8769765845238192,
+      "mean_retrieval_latency_ms": 0.1306,
+      "generated_n": 0,
+      "retrieval_error_n": 0,
+      "generation_error_n": 0
+    }
+  },
+  "limitations": [
+    "Synthetic project-authored evaluation set; not an external benchmark.",
+    "Group bootstrap interval reflects within-dataset grouping, not population uncertainty.",
+    "Answer fact coverage is keyword-based; semantic correctness and faithfulness require human review."
+  ]
+}

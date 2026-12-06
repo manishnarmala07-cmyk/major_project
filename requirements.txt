@@ -1,0 +1,11 @@
+streamlit
+openai
+google-genai==1.75.0
+python-dotenv
+langchain-text-splitters
+sentence-transformers
+transformers
+chromadb
+scikit-learn
+presidio-analyzer==2.2.366
+presidio-anonymizer==2.2.366

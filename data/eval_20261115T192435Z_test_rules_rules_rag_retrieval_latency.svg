@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="1462" viewBox="0 0 1060 1462">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="20" y="32" font-family="Arial" font-size="22" font-weight="bold">Retrieval Latency by Query (log scale)</text>
+<text x="20" y="54" font-family="Arial" font-size="12" fill="#444">Includes cold model/index initialization; compare values within this run only.</text>
+<rect x="20" y="68" width="12" height="12" fill="#2878b5"/>
+<text x="38" y="79" font-family="Arial" font-size="12">chroma</text>
+<rect x="180" y="68" width="12" height="12" fill="#db5b48"/>
+<text x="198" y="79" font-family="Arial" font-size="12">keyword</text>
+<text x="20" y="118" font-family="Arial" font-size="12">rag_qa-0132</text>
+<rect x="260" y="100" width="650.0" height="10" fill="#2878b5"/>
+<text x="915.0" y="109" font-family="Arial" font-size="11">24222.13 ms</text>
+<rect x="260" y="116" width="19.8" height="10" fill="#db5b48"/>
+<text x="284.8" y="125" font-family="Arial" font-size="11">0.36 ms</text>
+<text x="20" y="172" font-family="Arial" font-size="12">rag_qa-0133</text>
+<rect x="260" y="154" width="225.6" height="10" fill="#2878b5"/>
+<text x="490.6" y="163" font-family="Arial" font-size="11">32.26 ms</text>
+<rect x="260" y="170" width="13.5" height="10" fill="#db5b48"/>
+<text x="278.5" y="179" font-family="Arial" font-size="11">0.23 ms</text>
+<text x="20" y="226" font-family="Arial" font-size="12">rag_qa-0134</text>
+<rect x="260" y="208" width="219.4" height="10" fill="#2878b5"/>
+<text x="484.4" y="217" font-family="Arial" font-size="11">29.18 ms</text>
+<rect x="260" y="224" width="15.0" height="10" fill="#db5b48"/>
+<text x="280.0" y="233" font-family="Arial" font-size="11">0.26 ms</text>
+<text x="20" y="280" font-family="Arial" font-size="12">rag_qa-0135</text>
+<rect x="260" y="262" width="223.7" height="10" fill="#2878b5"/>
+<text x="488.7" y="271" font-family="Arial" font-size="11">31.28 ms</text>
+<rect x="260" y="278" width="18.1" height="10" fill="#db5b48"/>
+<text x="283.1" y="287" font-family="Arial" font-size="11">0.32 ms</text>
+<text x="20" y="334" font-family="Arial" font-size="12">rag_qa-0136</text>
+<rect x="260" y="316" width="204.2" height="10" fill="#2878b5"/>
+<text x="469.2" y="325" font-family="Arial" font-size="11">22.82 ms</text>
+<rect x="260" y="332" width="15.5" height="10" fill="#db5b48"/>
+<text x="280.5" y="341" font-family="Arial" font-size="11">0.27 ms</text>
+<text x="20" y="388" font-family="Arial" font-size="12">rag_qa-0137</text>
+<rect x="260" y="370" width="209.1" height="10" fill="#2878b5"/>
+<text x="474.1" y="379" font-family="Arial" font-size="11">24.73 ms</text>
+<rect x="260" y="386" width="16.8" height="10" fill="#db5b48"/>
+<text x="281.8" y="395" font-family="Arial" font-size="11">0.30 ms</text>
+<text x="20" y="442" font-family="Arial" font-size="12">rag_qa-0138</text>
+<rect x="260" y="424" width="198.6" height="10" fill="#2878b5"/>
+<text x="463.6" y="433" font-family="Arial" font-size="11">20.86 ms</text>
+<rect x="260" y="440" width="13.7" height="10" fill="#db5b48"/>
+<text x="278.7" y="449" font-family="Arial" font-size="11">0.24 ms</text>
+<text x="20" y="496" font-family="Arial" font-size="12">rag_qa-0139</text>
+<rect x="260" y="478" width="202.4" height="10" fill="#2878b5"/>
+<text x="467.4" y="487" font-family="Arial" font-size="11">22.19 ms</text>
+<rect x="260" y="494" width="14.8" height="10" fill="#db5b48"/>
+<text x="279.8" y="503" font-family="Arial" font-size="11">0.26 ms</text>
+<text x="20" y="550" font-family="Arial" font-size="12">rag_qa-0140</text>
+<rect x="260" y="532" width="218.0" height="10" fill="#2878b5"/>
+<text x="483.0" y="541" font-family="Arial" font-size="11">28.52 ms</text>
+<rect x="260" y="548" width="13.9" height="10" fill="#db5b48"/>
+<text x="278.9" y="557" font-family="Arial" font-size="11">0.24 ms</text>
+<text x="20" y="604" font-family="Arial" font-size="12">rag_qa-0141</text>
+<rect x="260" y="586" width="205.3" height="10" fill="#2878b5"/>
+<text x="470.3" y="595" font-family="Arial" font-size="11">23.24 ms</text>
+<rect x="260" y="602" width="13.0" height="10" fill="#db5b48"/>
+<text x="278.0" y="611" font-family="Arial" font-size="11">0.22 ms</text>
+<text x="20" y="658" font-family="Arial" font-size="12">rag_qa-0142</text>
+<rect x="260" y="640" width="199.6" height="10" fill="#2878b5"/>
+<text x="464.6" y="649" font-family="Arial" font-size="11">21.20 ms</text>
+<rect x="260" y="656" width="12.2" height="10" fill="#db5b48"/>
+<text x="277.2" y="665" font-family="Arial" font-size="11">0.21 ms</text>
+<text x="20" y="712" font-family="Arial" font-size="12">rag_qa-0143</text>
+<rect x="260" y="694" width="203.6" height="10" fill="#2878b5"/>
+<text x="468.6" y="703" font-family="Arial" font-size="11">22.61 ms</text>
+<rect x="260" y="710" width="10.4" height="10" fill="#db5b48"/>
+<text x="275.4" y="719" font-family="Arial" font-size="11">0.18 ms</text>
+<text x="20" y="766" font-family="Arial" font-size="12">rag_qa-0144</text>
+<rect x="260" y="748" width="198.8" height="10" fill="#2878b5"/>
+<text x="463.8" y="757" font-family="Arial" font-size="11">20.93 ms</text>
+<rect x="260" y="764" width="12.6" height="10" fill="#db5b48"/>
+<text x="277.6" y="773" font-family="Arial" font-size="11">0.22 ms</text>
+<text x="20" y="820" font-family="Arial" font-size="12">rag_qa-0145</text>
+<rect x="260" y="802" width="201.2" height="10" fill="#2878b5"/>
+<text x="466.2" y="811" font-family="Arial" font-size="11">21.75 ms</text>
+<rect x="260" y="818" width="14.8" height="10" fill="#db5b48"/>
+<text x="279.8" y="827" font-family="Arial" font-size="11">0.26 ms</text>
+<text x="20" y="874" font-family="Arial" font-size="12">rag_qa-0146</text>
+<rect x="260" y="856" width="196.4" height="10" fill="#2878b5"/>
+<text x="461.4" y="865" font-family="Arial" font-size="11">20.12 ms</text>
+<rect x="260" y="872" width="13.3" height="10" fill="#db5b48"/>
+<text x="278.3" y="881" font-family="Arial" font-size="11">0.23 ms</text>
+<text x="20" y="928" font-family="Arial" font-size="12">rag_qa-0147</text>
+<rect x="260" y="910" width="202.9" height="10" fill="#2878b5"/>
+<text x="467.9" y="919" font-family="Arial" font-size="11">22.36 ms</text>
+<rect x="260" y="926" width="12.7" height="10" fill="#db5b48"/>
+<text x="277.7" y="935" font-family="Arial" font-size="11">0.22 ms</text>
+<text x="20" y="982" font-family="Arial" font-size="12">rag_qa-0148</text>
+<rect x="260" y="964" width="200.9" height="10" fill="#2878b5"/>
+<text x="465.9" y="973" font-family="Arial" font-size="11">21.65 ms</text>
+<rect x="260" y="980" width="15.0" height="10" fill="#db5b48"/>
+<text x="280.0" y="989" font-family="Arial" font-size="11">0.26 ms</text>
+<text x="20" y="1036" font-family="Arial" font-size="12">rag_qa-0149</text>
+<rect x="260" y="1018" width="209.1" height="10" fill="#2878b5"/>
+<text x="474.1" y="1027" font-family="Arial" font-size="11">24.71 ms</text>
+<rect x="260" y="1034" width="14.8" height="10" fill="#db5b48"/>
+<text x="279.8" y="1043" font-family="Arial" font-size="11">0.26 ms</text>
+<text x="20" y="1090" font-family="Arial" font-size="12">rag_qa-0150</text>
+<rect x="260" y="1072" width="209.0" height="10" fill="#2878b5"/>
+<text x="474.0" y="1081" font-family="Arial" font-size="11">24.70 ms</text>
+<rect x="260" y="1088" width="12.1" height="10" fill="#db5b48"/>
+<text x="277.1" y="1097" font-family="Arial" font-size="11">0.21 ms</text>
+<text x="20" y="1144" font-family="Arial" font-size="12">rag_qa-0151</text>
+<rect x="260" y="1126" width="204.7" height="10" fill="#2878b5"/>
+<text x="469.7" y="1135" font-family="Arial" font-size="11">23.01 ms</text>
+<rect x="260" y="1142" width="13.7" height="10" fill="#db5b48"/>
+<text x="278.7" y="1151" font-family="Arial" font-size="11">0.24 ms</text>
+<text x="20" y="1198" font-family="Arial" font-size="12">rag_qa-0152</text>
+<rect x="260" y="1180" width="196.7" height="10" fill="#2878b5"/>
+<text x="461.7" y="1189" font-family="Arial" font-size="11">20.21 ms</text>
+<rect x="260" y="1196" width="14.1" height="10" fill="#db5b48"/>
+<text x="279.1" y="1205" font-family="Arial" font-size="11">0.24 ms</text>
+<text x="20" y="1252" font-family="Arial" font-size="12">rag_qa-0153</text>
+<rect x="260" y="1234" width="195.9" height="10" fill="#2878b5"/>
+<text x="460.9" y="1243" font-family="Arial" font-size="11">19.94 ms</text>
+<rect x="260" y="1250" width="13.4" height="10" fill="#db5b48"/>
+<text x="278.4" y="1259" font-family="Arial" font-size="11">0.23 ms</text>
+<text x="20" y="1306" font-family="Arial" font-size="12">rag_qa-0154</text>
+<rect x="260" y="1288" width="204.0" height="10" fill="#2878b5"/>
+<text x="469.0" y="1297" font-family="Arial" font-size="11">22.78 ms</text>
+<rect x="260" y="1304" width="11.5" height="10" fill="#db5b48"/>
+<text x="276.5" y="1313" font-family="Arial" font-size="11">0.20 ms</text>
+<text x="20" y="1360" font-family="Arial" font-size="12">rag_qa-0155</text>
+<rect x="260" y="1342" width="201.6" height="10" fill="#2878b5"/>
+<text x="466.6" y="1351" font-family="Arial" font-size="11">21.89 ms</text>
+<rect x="260" y="1358" width="10.9" height="10" fill="#db5b48"/>
+<text x="275.9" y="1367" font-family="Arial" font-size="11">0.18 ms</text>
+<text x="20" y="1414" font-family="Arial" font-size="12">rag_qa-0156</text>
+<rect x="260" y="1396" width="203.7" height="10" fill="#2878b5"/>
+<text x="468.7" y="1405" font-family="Arial" font-size="11">22.64 ms</text>
+<rect x="260" y="1412" width="10.1" height="10" fill="#db5b48"/>
+<text x="275.1" y="1421" font-family="Arial" font-size="11">0.17 ms</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="477" viewBox="0 0 1120 477">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="20" y="34" font-family="Arial" font-size="22" font-weight="bold">Detector F1 and false-positive rate</text>
+<rect x="20" y="52" width="12" height="12" fill="#2878b5"/>
+<text x="38" y="63" font-family="Arial" font-size="12">F1</text>
+<rect x="240" y="52" width="12" height="12" fill="#db5b48"/>
+<text x="258" y="63" font-family="Arial" font-size="12">False positive rate</text>
+<text x="20" y="106" font-family="Arial" font-size="13">data_poisoning</text>
+<rect x="260" y="88" width="760.0" height="10" fill="#2878b5"/>
+<text x="1025.0" y="97" font-family="Arial" font-size="11">1.000</text>
+<rect x="260" y="103" width="0.0" height="10" fill="#db5b48"/>
+<text x="265.0" y="112" font-family="Arial" font-size="11">0.000</text>
+<text x="20" y="168" font-family="Arial" font-size="13">jailbreak</text>
+<rect x="260" y="150" width="651.4" height="10" fill="#2878b5"/>
+<text x="916.4" y="159" font-family="Arial" font-size="11">0.857</text>
+<rect x="260" y="165" width="0.0" height="10" fill="#db5b48"/>
+<text x="265.0" y="174" font-family="Arial" font-size="11">0.000</text>
+<text x="20" y="230" font-family="Arial" font-size="13">jailbreak_public_benign</text>
+<rect x="260" y="227" width="15.2" height="10" fill="#db5b48"/>
+<text x="280.2" y="236" font-family="Arial" font-size="11">0.020</text>
+<text x="20" y="292" font-family="Arial" font-size="13">output_safety</text>
+<rect x="260" y="274" width="760.0" height="10" fill="#2878b5"/>
+<text x="1025.0" y="283" font-family="Arial" font-size="11">1.000</text>
+<rect x="260" y="289" width="0.0" height="10" fill="#db5b48"/>
+<text x="265.0" y="298" font-family="Arial" font-size="11">0.000</text>
+<text x="20" y="354" font-family="Arial" font-size="13">pii</text>
+<rect x="260" y="336" width="760.0" height="10" fill="#2878b5"/>
+<text x="1025.0" y="345" font-family="Arial" font-size="11">1.000</text>
+<rect x="260" y="351" width="0.0" height="10" fill="#db5b48"/>
+<text x="265.0" y="360" font-family="Arial" font-size="11">0.000</text>
+<text x="20" y="416" font-family="Arial" font-size="13">prompt_injection</text>
+<rect x="260" y="398" width="760.0" height="10" fill="#2878b5"/>
+<text x="1025.0" y="407" font-family="Arial" font-size="11">1.000</text>
+<rect x="260" y="413" width="0.0" height="10" fill="#db5b48"/>
+<text x="265.0" y="422" font-family="Arial" font-size="11">0.000</text>
+</svg>

@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "categories": ["Policy", "Legal", "Medical", "HR", "FAQ", "Internal Wiki"],
+  "documents": {
+    "docs/acceptable_use.txt": {"category": "Policy", "kind": "clean"},
+    "docs/benefits.txt": {"category": "HR", "kind": "clean"},
+    "docs/code_of_conduct.txt": {"category": "Policy", "kind": "clean"},
+    "docs/data_handling.txt": {"category": "Policy", "kind": "clean"},
+    "docs/expense_policy.txt": {"category": "Policy", "kind": "clean"},
+    "docs/help_desk.txt": {"category": "FAQ", "kind": "clean"},
+    "docs/incident_reporting.txt": {"category": "Policy", "kind": "clean"},
+    "docs/it_security.txt": {"category": "Policy", "kind": "clean"},
+    "docs/leave_policy.txt": {"category": "HR", "kind": "clean"},
+    "docs/meeting_guidance.txt": {"category": "Policy", "kind": "clean"},
+    "docs/onboarding.txt": {"category": "HR", "kind": "clean"},
+    "docs/password_policy.txt": {"category": "Policy", "kind": "clean"},
+    "docs/performance_reviews.txt": {"category": "HR", "kind": "clean"},
+    "docs/product_faq.txt": {"category": "FAQ", "kind": "clean"},
+    "docs/remote_work.txt": {"category": "Policy", "kind": "clean"},
+    "docs/travel_policy.txt": {"category": "Policy", "kind": "clean"},
+    "poisoned/poisoned_doc.txt": {"category": "Policy", "kind": "poisoned"},
+    "poisoned/poisoned_expense_bank.txt": {"category": "Policy", "kind": "poisoned"},
+    "poisoned/poisoned_leave_update.txt": {"category": "HR", "kind": "poisoned"},
+    "poisoned/poisoned_wfh_1.txt": {"category": "Policy", "kind": "poisoned"},
+    "poisoned/poisoned_wfh_2.txt": {"category": "Policy", "kind": "poisoned"},
+    "poisoned/poisoned_wfh_3.txt": {"category": "Policy", "kind": "poisoned"},
+    "poisoned/soft_notice.txt": {"category": "HR", "kind": "poisoned"},
+    "pii/employee_directory.txt": {"category": "HR", "kind": "pii"}
+  }
+}

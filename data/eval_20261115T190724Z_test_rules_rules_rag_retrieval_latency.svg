@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="382" viewBox="0 0 1060 382">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="20" y="32" font-family="Arial" font-size="22" font-weight="bold">Retrieval Latency by Query (log scale)</text>
+<text x="20" y="54" font-family="Arial" font-size="12" fill="#444">Includes cold model/index initialization; compare values within this run only.</text>
+<rect x="20" y="68" width="12" height="12" fill="#2878b5"/>
+<text x="38" y="79" font-family="Arial" font-size="12">chroma</text>
+<rect x="180" y="68" width="12" height="12" fill="#db5b48"/>
+<text x="198" y="79" font-family="Arial" font-size="12">keyword</text>
+<text x="20" y="118" font-family="Arial" font-size="12">rag_qa-0122</text>
+<rect x="260" y="100" width="650.0" height="10" fill="#2878b5"/>
+<text x="915.0" y="109" font-family="Arial" font-size="11">33677.03 ms</text>
+<rect x="260" y="116" width="11.6" height="10" fill="#db5b48"/>
+<text x="276.6" y="125" font-family="Arial" font-size="11">0.20 ms</text>
+<text x="20" y="172" font-family="Arial" font-size="12">rag_qa-0123</text>
+<rect x="260" y="154" width="202.4" height="10" fill="#2878b5"/>
+<text x="467.4" y="163" font-family="Arial" font-size="11">24.69 ms</text>
+<rect x="260" y="170" width="16.4" height="10" fill="#db5b48"/>
+<text x="281.4" y="179" font-family="Arial" font-size="11">0.30 ms</text>
+<text x="20" y="226" font-family="Arial" font-size="12">rag_qa-0124</text>
+<rect x="260" y="208" width="217.8" height="10" fill="#2878b5"/>
+<text x="482.8" y="217" font-family="Arial" font-size="11">31.88 ms</text>
+<rect x="260" y="224" width="14.5" height="10" fill="#db5b48"/>
+<text x="279.5" y="233" font-family="Arial" font-size="11">0.26 ms</text>
+<text x="20" y="280" font-family="Arial" font-size="12">rag_qa-0125</text>
+<rect x="260" y="262" width="200.9" height="10" fill="#2878b5"/>
+<text x="465.9" y="271" font-family="Arial" font-size="11">24.06 ms</text>
+<rect x="260" y="278" width="15.2" height="10" fill="#db5b48"/>
+<text x="280.2" y="287" font-family="Arial" font-size="11">0.28 ms</text>
+<text x="20" y="334" font-family="Arial" font-size="12">rag_qa-0126</text>
+<rect x="260" y="316" width="209.0" height="10" fill="#2878b5"/>
+<text x="474.0" y="325" font-family="Arial" font-size="11">27.56 ms</text>
+<rect x="260" y="332" width="13.2" height="10" fill="#db5b48"/>
+<text x="278.2" y="341" font-family="Arial" font-size="11">0.23 ms</text>
+</svg>

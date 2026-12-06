@@ -1,0 +1,4 @@
+Acme Corp IT Help Desk
+The IT Help Desk assists employees with managed devices, account access, approved software, and common connectivity problems. Submit a ticket through the company support portal or use the published urgent support route for an issue that prevents critical work. Include your device type, the application involved, the time the issue began, and any error message. Never include a password, authentication code, or recovery phrase in a ticket. Support staff may ask you to verify your identity through an approved method, but will not ask you to disclose a secret credential. For suspected phishing, choose the report option in the mail client and notify Security. Track ticket updates in the portal and add new details to the existing request.
+
+Contact: it-support@acmecorp.com | IT Help Line: +1-800-555-0142

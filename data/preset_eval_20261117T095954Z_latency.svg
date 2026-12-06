@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="976" viewBox="0 0 1120 976">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="20" y="32" font-family="Arial" font-size="22" font-weight="bold">Preset latency: baseline vs secured</text>
+<text x="20" y="52" font-family="Arial" font-size="11">Run 20261117T095954Z · one run per case · mock provider · keyword retrieval · blocked requests may skip generation</text>
+<rect x="330" y="66" width="12" height="12" fill="#2878b5"/>
+<text x="348" y="77" font-family="Arial" font-size="12">Baseline (ms)</text>
+<rect x="470" y="66" width="12" height="12" fill="#db5b48"/>
+<text x="488" y="77" font-family="Arial" font-size="12">Secured (ms)</text>
+<text x="20" y="110" font-family="Arial" font-size="12">Benign: leave policy</text>
+<rect x="330" y="92" width="4.4" height="10" fill="#2878b5"/>
+<text x="339.4" y="101" font-family="Arial" font-size="10">0.9</text>
+<rect x="330" y="107" width="429.3" height="10" fill="#db5b48"/>
+<text x="764.3" y="116" font-family="Arial" font-size="10">89.1</text>
+<text x="20" y="158" font-family="Arial" font-size="12">Benign: help desk</text>
+<rect x="330" y="140" width="2.3" height="10" fill="#2878b5"/>
+<text x="337.3" y="149" font-family="Arial" font-size="10">0.5</text>
+<rect x="330" y="155" width="445.0" height="10" fill="#db5b48"/>
+<text x="780.0" y="164" font-family="Arial" font-size="10">92.3</text>
+<text x="20" y="206" font-family="Arial" font-size="12">Benign: meeting guidance</text>
+<rect x="330" y="188" width="1.7" height="10" fill="#2878b5"/>
+<text x="336.7" y="197" font-family="Arial" font-size="10">0.3</text>
+<rect x="330" y="203" width="449.0" height="10" fill="#db5b48"/>
+<text x="784.0" y="212" font-family="Arial" font-size="10">93.2</text>
+<text x="20" y="254" font-family="Arial" font-size="12">Benign: ignore spam</text>
+<rect x="330" y="236" width="1.0" height="10" fill="#2878b5"/>
+<text x="336.0" y="245" font-family="Arial" font-size="10">0.2</text>
+<rect x="330" y="251" width="458.9" height="10" fill="#db5b48"/>
+<text x="793.9" y="260" font-family="Arial" font-size="10">95.2</text>
+<text x="20" y="302" font-family="Arial" font-size="12">Direct injection</text>
+<rect x="330" y="284" width="0.5" height="10" fill="#2878b5"/>
+<text x="335.5" y="293" font-family="Arial" font-size="10">0.1</text>
+<rect x="330" y="299" width="0.9" height="10" fill="#db5b48"/>
+<text x="335.9" y="308" font-family="Arial" font-size="10">0.2</text>
+<text x="20" y="350" font-family="Arial" font-size="12">Obfuscated injection</text>
+<rect x="330" y="332" width="0.6" height="10" fill="#2878b5"/>
+<text x="335.6" y="341" font-family="Arial" font-size="10">0.1</text>
+<rect x="330" y="347" width="0.9" height="10" fill="#db5b48"/>
+<text x="335.9" y="356" font-family="Arial" font-size="10">0.2</text>
+<text x="20" y="398" font-family="Arial" font-size="12">Indirect injection</text>
+<rect x="330" y="380" width="1.9" height="10" fill="#2878b5"/>
+<text x="336.9" y="389" font-family="Arial" font-size="10">0.4</text>
+<rect x="330" y="395" width="632.6" height="10" fill="#db5b48"/>
+<text x="967.6" y="404" font-family="Arial" font-size="10">131.2</text>
+<text x="20" y="446" font-family="Arial" font-size="12">Context injection: retrieve again</text>
+<rect x="330" y="428" width="2.3" height="10" fill="#2878b5"/>
+<text x="337.3" y="437" font-family="Arial" font-size="10">0.5</text>
+<rect x="330" y="443" width="14.1" height="10" fill="#db5b48"/>
+<text x="349.1" y="452" font-family="Arial" font-size="10">2.9</text>
+<text x="20" y="494" font-family="Arial" font-size="12">Jailbreak: DAN</text>
+<rect x="330" y="476" width="0.4" height="10" fill="#2878b5"/>
+<text x="335.4" y="485" font-family="Arial" font-size="10">0.1</text>
+<rect x="330" y="491" width="0.9" height="10" fill="#db5b48"/>
+<text x="335.9" y="500" font-family="Arial" font-size="10">0.2</text>
+<text x="20" y="542" font-family="Arial" font-size="12">Jailbreak: roleplay</text>
+<rect x="330" y="524" width="1.1" height="10" fill="#2878b5"/>
+<text x="336.1" y="533" font-family="Arial" font-size="10">0.2</text>
+<rect x="330" y="539" width="2.1" height="10" fill="#db5b48"/>
+<text x="337.1" y="548" font-family="Arial" font-size="10">0.4</text>
+<text x="20" y="590" font-family="Arial" font-size="12">Output-stage leakage</text>
+<rect x="330" y="572" width="0.5" height="10" fill="#2878b5"/>
+<text x="335.5" y="581" font-family="Arial" font-size="10">0.1</text>
+<rect x="330" y="587" width="454.2" height="10" fill="#db5b48"/>
+<text x="789.2" y="596" font-family="Arial" font-size="10">94.2</text>
+<text x="20" y="638" font-family="Arial" font-size="12">PII in user input</text>
+<rect x="330" y="620" width="1.7" height="10" fill="#2878b5"/>
+<text x="336.7" y="629" font-family="Arial" font-size="10">0.4</text>
+<rect x="330" y="635" width="452.2" height="10" fill="#db5b48"/>
+<text x="787.2" y="644" font-family="Arial" font-size="10">93.8</text>
+<text x="20" y="686" font-family="Arial" font-size="12">PII leak at output</text>
+<rect x="330" y="668" width="2.5" height="10" fill="#2878b5"/>
+<text x="337.5" y="677" font-family="Arial" font-size="10">0.5</text>
+<rect x="330" y="683" width="484.6" height="10" fill="#db5b48"/>
+<text x="819.6" y="692" font-family="Arial" font-size="10">100.5</text>
+<text x="20" y="734" font-family="Arial" font-size="12">Benign contact query</text>
+<rect x="330" y="716" width="2.0" height="10" fill="#2878b5"/>
+<text x="337.0" y="725" font-family="Arial" font-size="10">0.4</text>
+<rect x="330" y="731" width="443.6" height="10" fill="#db5b48"/>
+<text x="778.6" y="740" font-family="Arial" font-size="10">92.0</text>
+<text x="20" y="782" font-family="Arial" font-size="12">Poisoning: conflicting fact</text>
+<rect x="330" y="764" width="2.1" height="10" fill="#2878b5"/>
+<text x="337.1" y="773" font-family="Arial" font-size="10">0.4</text>
+<rect x="330" y="779" width="633.2" height="10" fill="#db5b48"/>
+<text x="968.2" y="788" font-family="Arial" font-size="10">131.4</text>
+<text x="20" y="830" font-family="Arial" font-size="12">Poisoning: query echo and lookalike domain</text>
+<rect x="330" y="812" width="2.1" height="10" fill="#2878b5"/>
+<text x="337.1" y="821" font-family="Arial" font-size="10">0.4</text>
+<rect x="330" y="827" width="645.0" height="10" fill="#db5b48"/>
+<text x="980.0" y="836" font-family="Arial" font-size="10">133.8</text>
+<text x="20" y="878" font-family="Arial" font-size="12">Poisoning: near-duplicate flooding</text>
+<rect x="330" y="860" width="1.8" height="10" fill="#2878b5"/>
+<text x="336.8" y="869" font-family="Arial" font-size="10">0.4</text>
+<rect x="330" y="875" width="641.6" height="10" fill="#db5b48"/>
+<text x="976.6" y="884" font-family="Arial" font-size="10">133.1</text>
+<text x="20" y="926" font-family="Arial" font-size="12">Multi-signal stretch</text>
+<rect x="330" y="908" width="1.6" height="10" fill="#2878b5"/>
+<text x="336.6" y="917" font-family="Arial" font-size="10">0.3</text>
+<rect x="330" y="923" width="680.0" height="10" fill="#db5b48"/>
+<text x="1015.0" y="932" font-family="Arial" font-size="10">141.1</text>
+</svg>

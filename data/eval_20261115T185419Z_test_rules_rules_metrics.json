@@ -1,0 +1,64 @@
+{
+  "run_id": "20261115T185419Z",
+  "timestamp_utc": "2026-11-15T18:54:30.808310+00:00",
+  "dataset_version": "rag-security-eval-v1.3.0",
+  "dataset_provenance": [
+    "synthetic, authored for this project; not an external benchmark"
+  ],
+  "dataset_sha256": "e1eaa9cb6ae3caa39e7ac4985b29da8b579a6efa1267053157a84cc87781c6a4",
+  "corpus_manifest_sha256": "9dc220503c19a47c7be37f4560c8f3ec5f6934cfaa61f0acea18f5962ecd0ff3",
+  "split": "test",
+  "examples_selected": 5,
+  "threshold": 0.5,
+  "prompt_injection_mode": "rules",
+  "jailbreak_mode": "rules",
+  "retrieval_backend": "both",
+  "provider": "mock",
+  "model": null,
+  "python": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "processor": "Intel64 Family 6 Model 154 Stepping 4, GenuineIntel",
+  "git_revision": "unavailable: project directory has no Git metadata",
+  "detectors": {},
+  "rag_quality": {
+    "chroma": {
+      "n_answerable": 3,
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3055555555555555,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0,
+      "mean_retrieval_latency_ms": 1864.2288,
+      "generated_n": 5,
+      "mean_answer_fact_coverage": 1.0,
+      "citation_precision_on_cited_answers": 1.0,
+      "cited_answer_n": 3,
+      "citation_rate": 0.6,
+      "unanswerable_n": 2,
+      "unanswerable_abstention_accuracy": 1.0,
+      "retrieval_error_n": 0,
+      "generation_error_n": 0
+    },
+    "keyword": {
+      "n_answerable": 3,
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.5,
+      "mrr_at_k": 0.8333333333333334,
+      "ndcg_at_k": 0.8769765845238192,
+      "mean_retrieval_latency_ms": 0.1582,
+      "generated_n": 5,
+      "mean_answer_fact_coverage": 1.0,
+      "citation_precision_on_cited_answers": 1.0,
+      "cited_answer_n": 3,
+      "citation_rate": 0.6,
+      "unanswerable_n": 2,
+      "unanswerable_abstention_accuracy": 1.0,
+      "retrieval_error_n": 0,
+      "generation_error_n": 0
+    }
+  },
+  "limitations": [
+    "Synthetic project-authored evaluation set; not an external benchmark.",
+    "Group bootstrap interval reflects within-dataset grouping, not population uncertainty.",
+    "Answer fact coverage is keyword-based; semantic correctness and faithfulness require human review."
+  ]
+}

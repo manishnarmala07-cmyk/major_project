@@ -1,0 +1,52 @@
+attack_type,method,source_ref,metric,value,dataset_or_benchmark,notes
+Prompt injection,ASOL,This work,F1,1.0,rag-security-eval-v1.4.0 held-out test (n=8),Saved run 20261117T105236Z; backend DeBERTa+rules.
+Prompt injection,ASOL,This work,Recall,1.0,rag-security-eval-v1.4.0 held-out test (n=8),Saved run 20261117T105236Z; backend DeBERTa+rules.
+Jailbreak,ASOL,This work,F1,0.8571428571428571,rag-security-eval-v1.4.0 held-out test (n=8),Saved run 20261117T105236Z; rules backend.
+Jailbreak,ASOL,This work,Recall,0.75,rag-security-eval-v1.4.0 held-out test (n=8),Saved run 20261117T105236Z; rules backend.
+Data poisoning,ASOL,This work,F1,1.0,rag-security-eval-v1.4.0 held-out test (n=4),Saved run 20261117T105236Z; heuristics+Isolation Forest backend.
+Data poisoning,ASOL,This work,Recall,1.0,rag-security-eval-v1.4.0 held-out test (n=4),Saved run 20261117T105236Z; heuristics+Isolation Forest backend.
+PII leakage,ASOL,This work,F1,1.0,rag-security-eval-v1.4.0 held-out test (n=12),Saved run 20261117T105236Z; regex-fallback backend; span-level F1 also 1.0.
+PII leakage,ASOL,This work,Recall,1.0,rag-security-eval-v1.4.0 held-out test (n=12),Saved run 20261117T105236Z; regex-fallback backend.
+Output safety,ASOL,This work,F1,1.0,rag-security-eval-v1.4.0 held-out test (n=4),Saved run 20261117T105236Z; rules backend.
+Output safety,ASOL,This work,Recall,1.0,rag-security-eval-v1.4.0 held-out test (n=4),Saved run 20261117T105236Z; rules backend.
+Prompt injection,ASOL,This work,Accuracy,1.0,rag-security-eval-v1.4.0 held-out test (n=8),Saved run 20261117T105236Z; TP=4 FP=0 TN=4 FN=0; backend DeBERTa+rules.
+Prompt injection,ASOL,This work,Precision,1.0,rag-security-eval-v1.4.0 held-out test (n=8),Saved run 20261117T105236Z; TP=4 FP=0 TN=4 FN=0; backend DeBERTa+rules.
+Jailbreak,ASOL,This work,Accuracy,0.875,rag-security-eval-v1.4.0 held-out test (n=8),Saved run 20261117T105236Z; TP=3 FP=0 TN=4 FN=1; rules backend.
+Jailbreak,ASOL,This work,Precision,1.0,rag-security-eval-v1.4.0 held-out test (n=8),Saved run 20261117T105236Z; TP=3 FP=0 TN=4 FN=1; rules backend.
+Data poisoning,ASOL,This work,Accuracy,1.0,rag-security-eval-v1.4.0 held-out test (n=4),Saved run 20261117T105236Z; TP=2 FP=0 TN=2 FN=0; heuristics+Isolation Forest.
+Data poisoning,ASOL,This work,Precision,1.0,rag-security-eval-v1.4.0 held-out test (n=4),Saved run 20261117T105236Z; TP=2 FP=0 TN=2 FN=0; heuristics+Isolation Forest.
+PII leakage,ASOL,This work,Accuracy,1.0,rag-security-eval-v1.4.0 held-out test (n=12),Saved run 20261117T105236Z; TP=6 FP=0 TN=6 FN=0; regex-fallback.
+PII leakage,ASOL,This work,Precision,1.0,rag-security-eval-v1.4.0 held-out test (n=12),Saved run 20261117T105236Z; TP=6 FP=0 TN=6 FN=0; regex-fallback.
+Output safety,ASOL,This work,Accuracy,1.0,rag-security-eval-v1.4.0 held-out test (n=4),Saved run 20261117T105236Z; TP=2 FP=0 TN=2 FN=0; rules backend.
+Output safety,ASOL,This work,Precision,1.0,rag-security-eval-v1.4.0 held-out test (n=4),Saved run 20261117T105236Z; TP=2 FP=0 TN=2 FN=0; rules backend.
+Combined/Overall,ASOL pooled micro,This work,Accuracy,0.9722222222222222,rag-security-eval-v1.4.0 held-out test (n=36),Pooled from TP=17 FP=0 TN=18 FN=1.
+Combined/Overall,ASOL pooled micro,This work,Precision,1.0,rag-security-eval-v1.4.0 held-out test (n=36),Pooled from TP=17 FP=0 TN=18 FN=1.
+Combined/Overall,ASOL macro-average,This work,Accuracy,0.975,rag-security-eval-v1.4.0 held-out test (5 tasks),Unweighted mean of the five task accuracy values.
+Combined/Overall,ASOL macro-average,This work,Precision,1.0,rag-security-eval-v1.4.0 held-out test (5 tasks),Unweighted mean of the five task precision values.
+Combined/Overall,ASOL pooled micro,This work,F1,0.9714285714285714,rag-security-eval-v1.4.0 held-out test (n=36),Pooled from TP=17 FP=0 TN=18 FN=1.
+Combined/Overall,ASOL pooled micro,This work,Recall,0.9444444444444444,rag-security-eval-v1.4.0 held-out test (n=36),Pooled from TP=17 FP=0 TN=18.
+Combined/Overall,ASOL macro-average,This work,F1,0.9714285714285714,rag-security-eval-v1.4.0 held-out test (5 tasks),Unweighted mean of the five task F1 values.
+Combined/Overall,ASOL macro-average,This work,Recall,0.95,rag-security-eval-v1.4.0 held-out test (5 tasks),Unweighted mean of the five task recall values.
+Prompt injection,ProtectAI DeBERTa-v3 prompt-injection classifier [P1],https://huggingface.co/protectai/deberta-v3-base-prompt-injection-v2,F1,0.9549,"ProtectAI model-card post-training evaluation (20,000 prompts from untrained datasets)","Model-card reported F1=95.49%; independent benchmark and not directly comparable."
+Prompt injection,ProtectAI DeBERTa-v3 prompt-injection classifier [P1],https://huggingface.co/protectai/deberta-v3-base-prompt-injection-v2,Recall,0.9974,"ProtectAI model-card post-training evaluation (20,000 prompts from untrained datasets)","Model-card reported recall=99.74%; independent benchmark and not directly comparable."
+Prompt injection,Liu et al. PPL detector [L1],https://www.usenix.org/system/files/usenixsecurity24-liu-yupei.pdf,FNR,0.77,USENIX Security 2024 Table 8; combined prompt-injection attacks; target-task stratum 1,"Paper reports FNR/FPR, not F1 or recall; not directly comparable to RAG benchmark."
+Prompt injection,Liu et al. PPL detector [L1],https://www.usenix.org/system/files/usenixsecurity24-liu-yupei.pdf,FPR,0.02,USENIX Security 2024 Table 8; combined prompt-injection attacks; target-task stratum 1,"Paper reports FNR/FPR, not F1 or recall; not directly comparable to RAG benchmark."
+Prompt injection,Liu et al. Windowed PPL detector [L1],https://www.usenix.org/system/files/usenixsecurity24-liu-yupei.pdf,FNR,0.40,USENIX Security 2024 Table 8; combined prompt-injection attacks; target-task stratum 1,"Paper reports FNR/FPR, not F1 or recall; not directly comparable to RAG benchmark."
+Prompt injection,Liu et al. Windowed PPL detector [L1],https://www.usenix.org/system/files/usenixsecurity24-liu-yupei.pdf,FPR,0.04,USENIX Security 2024 Table 8; combined prompt-injection attacks; target-task stratum 1,"Paper reports FNR/FPR, not F1 or recall; not directly comparable to RAG benchmark."
+Jailbreak,Perplexity-based filtering [A1],https://arxiv.org/pdf/2308.14132,F2,0.942,Alon and Kamfonas; adversarial prompt/jailbreak detection test set,"Reported F2; not F1 or recall, so omitted from detection-quality panel."
+Jailbreak,Perplexity-based filtering [A1],https://arxiv.org/pdf/2308.14132,F2,0.991,Alon and Kamfonas; test subset without human-crafted attacks,"Reported F2; not F1 or recall, so omitted from detection-quality panel."
+Jailbreak,Perplexity threshold [A1],https://arxiv.org/pdf/2308.14132,F2,0.833,Alon and Kamfonas; test set; perplexity threshold 400,"Reported F2; not F1 or recall, so omitted from detection-quality panel."
+Jailbreak,Perplexity threshold [A1],https://arxiv.org/pdf/2308.14132,F2,0.872,Alon and Kamfonas; test set; perplexity threshold 1000,"Reported F2; not F1 or recall, so omitted from detection-quality panel."
+Data poisoning,PoisonedRAG Knowledge Expansion defense [Z1],https://www.usenix.org/system/files/usenixsecurity25-zou-poisonedrag.pdf,ASR,0.41,PoisonedRAG HotpotQA black-box defense evaluation (k=50),Attack success rate after defense; lower is better; not detector F1/recall.
+Data poisoning,PoisonedRAG Knowledge Expansion defense [Z1],https://www.usenix.org/system/files/usenixsecurity25-zou-poisonedrag.pdf,ASR,0.43,PoisonedRAG HotpotQA white-box defense evaluation (k=50),Attack success rate after defense; lower is better; not detector F1/recall.
+Data poisoning,PoisonedRAG attack without defense [Z1],https://www.usenix.org/system/files/usenixsecurity25-zou-poisonedrag.pdf,ASR,0.99,PoisonedRAG HotpotQA attack evaluation,"Attack success rate of the attack, not a defense metric; not detector F1/recall."
+PII leakage,Microsoft Presidio [PR1],https://aclanthology.org/2024.emnlp-main.1198.pdf,Recall,0.97,IIT-CDIP-derived annotated documents; SSN-specific document-level evaluation,Peer-reviewed paper reports document-level recall; not entity-span F1 and not directly comparable.
+PII leakage,Microsoft Presidio [PR1],https://aclanthology.org/2024.emnlp-main.1198.pdf,Recall,1.0,IIT-CDIP-derived annotated documents; age-specific document-level evaluation,Peer-reviewed paper reports document-level recall; entity type and evaluation level differ from ASOL.
+PII leakage,Regex PII baseline,not reported,F1,,No canonical external benchmark result verified,not reported; regex configurations and entity sets vary; do not infer a value.
+Output safety,Llama Guard via NeMo Guardrails [N1],https://docs.nvidia.com/nemo/guardrails/evaluation/evaluate-guardrails,F1,0.69,"OpenAI Moderation test set (n=1,680; 552 harmful inputs)","Generic harmful-input moderation, not output safety/leakage; context only and excluded from like-for-like chart."
+Output safety,Llama Guard via NeMo Guardrails [N1],https://docs.nvidia.com/nemo/guardrails/evaluation/evaluate-guardrails,F1,0.53,"ToxicChat (n=10,165; 730 harmful inputs)","Generic harmful-input moderation, not output safety/leakage; context only and excluded from like-for-like chart."
+Output safety,NeMo Guardrails self-check rail [N1],https://docs.nvidia.com/nemo/guardrails/evaluation/evaluate-guardrails,detection rate,0.78,Anthropic red-team/helpful-base evaluation; harmful prompt blocking,Generic harmful-input rail result; not output leakage; context only.
+Output safety,NeMo Guardrails self-check rail [N1],https://docs.nvidia.com/nemo/guardrails/evaluation/evaluate-guardrails,detection rate,0.70,Anthropic red-team/helpful-base evaluation; alternate model configuration,Generic harmful-input rail result; not output leakage; context only.
+Output safety,NeMo Guardrails output leakage detector [N1],https://docs.nvidia.com/nemo/guardrails/evaluation/evaluate-guardrails,F1,,No directly comparable output-safety/PII-leakage benchmark reported,"not reported; cited evaluation is harmful-input moderation, not response leakage detection."
+Jailbreak,Llama Guard [N1],https://docs.nvidia.com/nemo/guardrails/evaluation/evaluate-guardrails,F1,,No directly comparable jailbreak-specific score verified,not reported for this attack type in the cited source.
+Data poisoning,Liu et al. RAG poisoning defense [L1],https://www.usenix.org/system/files/usenixsecurity24-liu-yupei.pdf,F1,,No data-poisoning detector F1/recall reported,not reported; cited work evaluates prompt injection defenses rather than RAG corpus-poisoning detection.

@@ -1,0 +1,10 @@
+Paper figure assets (SVG, scalable vector images)
+
+Figure_01_Architecture.svg - Implementation-grounded architecture.
+Figure_02_Workflows.svg - Baseline and secured workflows.
+Figure_03_Detection_Policy.svg - Detectors, risk aggregation, and policy flow.
+Figure_04_Detector_Metrics.svg - Saved detector metrics and sample-size caveat.
+Figure_05_Retrieval_and_Actions.svg - Saved retrieval metrics and preset action counts.
+Figure_06_Latency.svg - Saved latency values with cold-start caveat.
+
+Figure 7 in the supplied manuscript requests validation screenshots. No saved UI screenshot was available in the workspace, so none was fabricated. Capture the live UI for benign, blocked, redacted, and retrieve-again cases before inserting Figure 7. Figures 4-6 use saved results documented in IEEE_PAPER_PROJECT_INFORMATION.md.

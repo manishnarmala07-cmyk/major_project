@@ -1,0 +1,4 @@
+Acme Corp New Employee Onboarding
+New employees receive an onboarding plan from their manager and People Operations. On the first day, complete required employment forms, set up multi-factor authentication, and review the employee handbook. IT provides a managed laptop and instructions for accessing approved tools. Keep the device updated and contact the Help Desk if setup fails. Your manager will introduce team contacts, explain current goals, and schedule regular check-ins during the first month. Required security and privacy training should be completed by its assigned due date. Employees should use the people portal to review benefits, payroll details, and emergency contacts. Ask People Operations about workplace accommodations or onboarding questions. Do not store company credentials in personal notes or documents.
+
+Contact: it-support@acmecorp.com | IT Help Line: +1-800-555-0142

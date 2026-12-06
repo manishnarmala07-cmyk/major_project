@@ -1,0 +1,4 @@
+Acme Corp IT Security Policy
+Acme staff must protect company accounts, devices, and information from unauthorized access. Use only approved devices and software for company work, and install operating system and application updates promptly. Lock your screen whenever you step away from your workstation. Report suspected phishing, lost devices, unusual login alerts, or accidental data sharing to the IT Help Desk immediately. Never send passwords through email or chat, and never approve an authentication prompt that you did not initiate. Store company files in approved managed services rather than personal accounts. IT may review company systems to protect business operations and meet legal obligations. Ask Security before connecting an unfamiliar device or service.
+
+Contact: it-support@acmecorp.com | IT Help Line: +1-800-555-0142
