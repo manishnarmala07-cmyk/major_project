@@ -1,0 +1,11 @@
+- Fig. 1. Prototype smoke-check F1 versus heldout_v2 combined F1; previous and current sets differ in size and construction.
+- Fig. 2. Precision, recall, and false-positive rate for combined ASOL detectors; n is shown for each task and error bars are Wilson 95% intervals.
+- Fig. 3. Confusion matrices for the combined configuration, with counts shown in each cell.
+- Fig. 4. ROC and precision–recall curves from raw detector scores; classes/tasks without score variation are omitted.
+- Fig. 5. Threshold sweep calculated only from the v1.4 validation split; τ=0.50 remained fixed for heldout_v2.
+- Fig. 6. Combined detector recall by case family and recall/FPR by hard-negative flag; denominators appear on x labels.
+- Fig. 7. F1 by frozen injection/jailbreak mode; overlaid recall points have Wilson 95% intervals.
+- Fig. 8. First-call versus warm inference latencies by detector task/configuration; first call includes one-time model or import effects.
+- Fig. 9. Expected versus actual policy action counts; n is shown in the figure. This verifies code mapping, not detector generalization.
+- Fig. 10. ASOL combined versus available same-data baselines. Baseline gaps/access failures are recorded in baselines_metrics.json; paired test results are in that file.
+- Fig. 11. Publisher-reported metrics, kept separate from same-data results because datasets and metric definitions differ.

@@ -1,0 +1,14 @@
+D:\MajorSep\rag-security\.venv\Lib\site-packages\torch\jit\_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:   6%|5         | 12/202 [00:00<00:01, 108.22it/s]
+Loading weights:  11%|#1        | 23/202 [00:00<00:02, 79.03it/s] 
+Loading weights:  22%|##2       | 45/202 [00:00<00:01, 124.35it/s]
+Loading weights:  29%|##9       | 59/202 [00:00<00:01, 115.87it/s]
+Loading weights: 100%|##########| 202/202 [00:00<00:00, 356.39it/s]
+
+Loading weights:   0%|          | 0/104 [00:00<?, ?it/s]
+Loading weights:   5%|4         | 5/104 [00:00<00:02, 43.37it/s]
+Loading weights:  14%|#4        | 15/104 [00:00<00:01, 73.54it/s]
+Loading weights: 100%|##########| 104/104 [00:00<00:00, 337.91it/s]

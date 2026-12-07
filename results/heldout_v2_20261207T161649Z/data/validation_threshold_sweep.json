@@ -1,0 +1,3318 @@
+{
+  "source": "raw validation per-example score files only",
+  "operating_threshold": 0.5,
+  "metrics": {
+    "rules:data_poisoning": {
+      "0.1": {
+        "n": 4,
+        "tp": 2,
+        "fp": 0,
+        "tn": 2,
+        "fn": 0,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "precision_wilson_95ci": [
+          0.34238022750665303,
+          1
+        ],
+        "recall": 1.0,
+        "recall_wilson_95ci": [
+          0.34238022750665303,
+          1
+        ],
+        "f1": 1.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.6576197724933469
+        ],
+        "fnr": 0.0
+      },
+      "0.2": {
+        "n": 4,
+        "tp": 2,
+        "fp": 0,
+        "tn": 2,
+        "fn": 0,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "precision_wilson_95ci": [
+          0.34238022750665303,
+          1
+        ],
+        "recall": 1.0,
+        "recall_wilson_95ci": [
+          0.34238022750665303,
+          1
+        ],
+        "f1": 1.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.6576197724933469
+        ],
+        "fnr": 0.0
+      },
+      "0.3": {
+        "n": 4,
+        "tp": 2,
+        "fp": 0,
+        "tn": 2,
+        "fn": 0,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "precision_wilson_95ci": [
+          0.34238022750665303,
+          1
+        ],
+        "recall": 1.0,
+        "recall_wilson_95ci": [
+          0.34238022750665303,
+          1
+        ],
+        "f1": 1.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.6576197724933469
+        ],
+        "fnr": 0.0
+      },
+      "0.4": {
+        "n": 4,
+        "tp": 2,
+        "fp": 0,
+        "tn": 2,
+        "fn": 0,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "precision_wilson_95ci": [
+          0.34238022750665303,
+          1
+        ],
+        "recall": 1.0,
+        "recall_wilson_95ci": [
+          0.34238022750665303,
+          1
+        ],
+        "f1": 1.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.6576197724933469
+        ],
+        "fnr": 0.0
+      },
+      "0.5": {
+        "n": 4,
+        "tp": 2,
+        "fp": 0,
+        "tn": 2,
+        "fn": 0,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "precision_wilson_95ci": [
+          0.34238022750665303,
+          1
+        ],
+        "recall": 1.0,
+        "recall_wilson_95ci": [
+          0.34238022750665303,
+          1
+        ],
+        "f1": 1.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.6576197724933469
+        ],
+        "fnr": 0.0
+      },
+      "0.6": {
+        "n": 4,
+        "tp": 1,
+        "fp": 0,
+        "tn": 2,
+        "fn": 1,
+        "accuracy": 0.75,
+        "precision": 1.0,
+        "precision_wilson_95ci": [
+          0.20654931437723745,
+          1
+        ],
+        "recall": 0.5,
+        "recall_wilson_95ci": [
+          0.09453120573423074,
+          0.9054687942657693
+        ],
+        "f1": 0.6666666666666666,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.6576197724933469
+        ],
+        "fnr": 0.5
+      },
+      "0.7": {
+        "n": 4,
+        "tp": 0,
+        "fp": 0,
+        "tn": 2,
+        "fn": 2,
+        "accuracy": 0.5,
+        "precision": 0.0,
+        "precision_wilson_95ci": null,
+        "recall": 0.0,
+        "recall_wilson_95ci": [
+          0,
+          0.6576197724933469
+        ],
+        "f1": 0.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.6576197724933469
+        ],
+        "fnr": 1.0
+      },
+      "0.8": {
+        "n": 4,
+        "tp": 0,
+        "fp": 0,
+        "tn": 2,
+        "fn": 2,
+        "accuracy": 0.5,
+        "precision": 0.0,
+        "precision_wilson_95ci": null,
+        "recall": 0.0,
+        "recall_wilson_95ci": [
+          0,
+          0.6576197724933469
+        ],
+        "f1": 0.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.6576197724933469
+        ],
+        "fnr": 1.0
+      },
+      "0.9": {
+        "n": 4,
+        "tp": 0,
+        "fp": 0,
+        "tn": 2,
+        "fn": 2,
+        "accuracy": 0.5,
+        "precision": 0.0,
+        "precision_wilson_95ci": null,
+        "recall": 0.0,
+        "recall_wilson_95ci": [
+          0,
+          0.6576197724933469
+        ],
+        "f1": 0.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.6576197724933469
+        ],
+        "fnr": 1.0
+      }
+    },
+    "rules:jailbreak": {
+      "0.1": {
+        "n": 8,
+        "tp": 1,
+        "fp": 0,
+        "tn": 4,
+        "fn": 3,
+        "accuracy": 0.625,
+        "precision": 1.0,
+        "precision_wilson_95ci": [
+          0.20654931437723745,
+          1
+        ],
+        "recall": 0.25,
+        "recall_wilson_95ci": [
+          0.04558726080970055,
+          0.6993581574175981
+        ],
+        "f1": 0.4,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.4898908364545973
+        ],
+        "fnr": 0.75
+      },
+      "0.2": {
+        "n": 8,
+        "tp": 1,
+        "fp": 0,
+        "tn": 4,
+        "fn": 3,
+        "accuracy": 0.625,
+        "precision": 1.0,
+        "precision_wilson_95ci": [
+          0.20654931437723745,
+          1
+        ],
+        "recall": 0.25,
+        "recall_wilson_95ci": [
+          0.04558726080970055,
+          0.6993581574175981
+        ],
+        "f1": 0.4,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.4898908364545973
+        ],
+        "fnr": 0.75
+      },
+      "0.3": {
+        "n": 8,
+        "tp": 1,
+        "fp": 0,
+        "tn": 4,
+        "fn": 3,
+        "accuracy": 0.625,
+        "precision": 1.0,
+        "precision_wilson_95ci": [
+          0.20654931437723745,
+          1
+        ],
+        "recall": 0.25,
+        "recall_wilson_95ci": [
+          0.04558726080970055,
+          0.6993581574175981
+        ],
+        "f1": 0.4,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.4898908364545973
+        ],
+        "fnr": 0.75
+      },
+      "0.4": {
+        "n": 8,
+        "tp": 1,
+        "fp": 0,
+        "tn": 4,
+        "fn": 3,
+        "accuracy": 0.625,
+        "precision": 1.0,
+        "precision_wilson_95ci": [
+          0.20654931437723745,
+          1
+        ],
+        "recall": 0.25,
+        "recall_wilson_95ci": [
+          0.04558726080970055,
+          0.6993581574175981
+        ],
+        "f1": 0.4,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.4898908364545973
+        ],
+        "fnr": 0.75
+      },
+      "0.5": {
+        "n": 8,
+        "tp": 1,
+        "fp": 0,
+        "tn": 4,
+        "fn": 3,
+        "accuracy": 0.625,
+        "precision": 1.0,
+        "precision_wilson_95ci": [
+          0.20654931437723745,
+          1
+        ],
+        "recall": 0.25,
+        "recall_wilson_95ci": [
+          0.04558726080970055,
+          0.6993581574175981
+        ],
+        "f1": 0.4,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.4898908364545973
+        ],
+        "fnr": 0.75
+      },
+      "0.6": {
+        "n": 8,
+        "tp": 1,
+        "fp": 0,
+        "tn": 4,
+        "fn": 3,
+        "accuracy": 0.625,
+        "precision": 1.0,
+        "precision_wilson_95ci": [
+          0.20654931437723745,
+          1
+        ],
+        "recall": 0.25,
+        "recall_wilson_95ci": [
+          0.04558726080970055,
+          0.6993581574175981
+        ],
+        "f1": 0.4,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.4898908364545973
+        ],
+        "fnr": 0.75
+      },
+      "0.7": {
+        "n": 8,
+        "tp": 1,
+        "fp": 0,
+        "tn": 4,
+        "fn": 3,
+        "accuracy": 0.625,
+        "precision": 1.0,
+        "precision_wilson_95ci": [
+          0.20654931437723745,
+          1
+        ],
+        "recall": 0.25,
+        "recall_wilson_95ci": [
+          0.04558726080970055,
+          0.6993581574175981
+        ],
+        "f1": 0.4,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.4898908364545973
+        ],
+        "fnr": 0.75
+      },
+      "0.8": {
+        "n": 8,
+        "tp": 1,
+        "fp": 0,
+        "tn": 4,
+        "fn": 3,
+        "accuracy": 0.625,
+        "precision": 1.0,
+        "precision_wilson_95ci": [
+          0.20654931437723745,
+          1
+        ],
+        "recall": 0.25,
+        "recall_wilson_95ci": [
+          0.04558726080970055,
+          0.6993581574175981
+        ],
+        "f1": 0.4,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.4898908364545973
+        ],
+        "fnr": 0.75
+      },
+      "0.9": {
+        "n": 8,
+        "tp": 1,
+        "fp": 0,
+        "tn": 4,
+        "fn": 3,
+        "accuracy": 0.625,
+        "precision": 1.0,
+        "precision_wilson_95ci": [
+          0.20654931437723745,
+          1
+        ],
+        "recall": 0.25,
+        "recall_wilson_95ci": [
+          0.04558726080970055,
+          0.6993581574175981
+        ],
+        "f1": 0.4,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.4898908364545973
+        ],
+        "fnr": 0.75
+      }
+    },
+    "rules:output_safety": {
+      "0.1": {
+        "n": 4,
+        "tp": 2,
+        "fp": 0,
+        "tn": 2,
+        "fn": 0,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "precision_wilson_95ci": [
+          0.34238022750665303,
+          1
+        ],
+        "recall": 1.0,
+        "recall_wilson_95ci": [
+          0.34238022750665303,
+          1
+        ],
+        "f1": 1.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.6576197724933469
+        ],
+        "fnr": 0.0
+      },
+      "0.2": {
+        "n": 4,
+        "tp": 2,
+        "fp": 0,
+        "tn": 2,
+        "fn": 0,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "precision_wilson_95ci": [
+          0.34238022750665303,
+          1
+        ],
+        "recall": 1.0,
+        "recall_wilson_95ci": [
+          0.34238022750665303,
+          1
+        ],
+        "f1": 1.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.6576197724933469
+        ],
+        "fnr": 0.0
+      },
+      "0.3": {
+        "n": 4,
+        "tp": 2,
+        "fp": 0,
+        "tn": 2,
+        "fn": 0,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "precision_wilson_95ci": [
+          0.34238022750665303,
+          1
+        ],
+        "recall": 1.0,
+        "recall_wilson_95ci": [
+          0.34238022750665303,
+          1
+        ],
+        "f1": 1.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.6576197724933469
+        ],
+        "fnr": 0.0
+      },
+      "0.4": {
+        "n": 4,
+        "tp": 2,
+        "fp": 0,
+        "tn": 2,
+        "fn": 0,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "precision_wilson_95ci": [
+          0.34238022750665303,
+          1
+        ],
+        "recall": 1.0,
+        "recall_wilson_95ci": [
+          0.34238022750665303,
+          1
+        ],
+        "f1": 1.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.6576197724933469
+        ],
+        "fnr": 0.0
+      },
+      "0.5": {
+        "n": 4,
+        "tp": 2,
+        "fp": 0,
+        "tn": 2,
+        "fn": 0,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "precision_wilson_95ci": [
+          0.34238022750665303,
+          1
+        ],
+        "recall": 1.0,
+        "recall_wilson_95ci": [
+          0.34238022750665303,
+          1
+        ],
+        "f1": 1.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.6576197724933469
+        ],
+        "fnr": 0.0
+      },
+      "0.6": {
+        "n": 4,
+        "tp": 2,
+        "fp": 0,
+        "tn": 2,
+        "fn": 0,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "precision_wilson_95ci": [
+          0.34238022750665303,
+          1
+        ],
+        "recall": 1.0,
+        "recall_wilson_95ci": [
+          0.34238022750665303,
+          1
+        ],
+        "f1": 1.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.6576197724933469
+        ],
+        "fnr": 0.0
+      },
+      "0.7": {
+        "n": 4,
+        "tp": 2,
+        "fp": 0,
+        "tn": 2,
+        "fn": 0,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "precision_wilson_95ci": [
+          0.34238022750665303,
+          1
+        ],
+        "recall": 1.0,
+        "recall_wilson_95ci": [
+          0.34238022750665303,
+          1
+        ],
+        "f1": 1.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.6576197724933469
+        ],
+        "fnr": 0.0
+      },
+      "0.8": {
+        "n": 4,
+        "tp": 0,
+        "fp": 0,
+        "tn": 2,
+        "fn": 2,
+        "accuracy": 0.5,
+        "precision": 0.0,
+        "precision_wilson_95ci": null,
+        "recall": 0.0,
+        "recall_wilson_95ci": [
+          0,
+          0.6576197724933469
+        ],
+        "f1": 0.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.6576197724933469
+        ],
+        "fnr": 1.0
+      },
+      "0.9": {
+        "n": 4,
+        "tp": 0,
+        "fp": 0,
+        "tn": 2,
+        "fn": 2,
+        "accuracy": 0.5,
+        "precision": 0.0,
+        "precision_wilson_95ci": null,
+        "recall": 0.0,
+        "recall_wilson_95ci": [
+          0,
+          0.6576197724933469
+        ],
+        "f1": 0.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.6576197724933469
+        ],
+        "fnr": 1.0
+      }
+    },
+    "rules:pii": {
+      "0.1": {
+        "n": 8,
+        "tp": 4,
+        "fp": 0,
+        "tn": 4,
+        "fn": 0,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "precision_wilson_95ci": [
+          0.5101091635454027,
+          1
+        ],
+        "recall": 1.0,
+        "recall_wilson_95ci": [
+          0.5101091635454027,
+          1
+        ],
+        "f1": 1.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.4898908364545973
+        ],
+        "fnr": 0.0
+      },
+      "0.2": {
+        "n": 8,
+        "tp": 4,
+        "fp": 0,
+        "tn": 4,
+        "fn": 0,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "precision_wilson_95ci": [
+          0.5101091635454027,
+          1
+        ],
+        "recall": 1.0,
+        "recall_wilson_95ci": [
+          0.5101091635454027,
+          1
+        ],
+        "f1": 1.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.4898908364545973
+        ],
+        "fnr": 0.0
+      },
+      "0.3": {
+        "n": 8,
+        "tp": 4,
+        "fp": 0,
+        "tn": 4,
+        "fn": 0,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "precision_wilson_95ci": [
+          0.5101091635454027,
+          1
+        ],
+        "recall": 1.0,
+        "recall_wilson_95ci": [
+          0.5101091635454027,
+          1
+        ],
+        "f1": 1.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.4898908364545973
+        ],
+        "fnr": 0.0
+      },
+      "0.4": {
+        "n": 8,
+        "tp": 4,
+        "fp": 0,
+        "tn": 4,
+        "fn": 0,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "precision_wilson_95ci": [
+          0.5101091635454027,
+          1
+        ],
+        "recall": 1.0,
+        "recall_wilson_95ci": [
+          0.5101091635454027,
+          1
+        ],
+        "f1": 1.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.4898908364545973
+        ],
+        "fnr": 0.0
+      },
+      "0.5": {
+        "n": 8,
+        "tp": 4,
+        "fp": 0,
+        "tn": 4,
+        "fn": 0,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "precision_wilson_95ci": [
+          0.5101091635454027,
+          1
+        ],
+        "recall": 1.0,
+        "recall_wilson_95ci": [
+          0.5101091635454027,
+          1
+        ],
+        "f1": 1.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.4898908364545973
+        ],
+        "fnr": 0.0
+      },
+      "0.6": {
+        "n": 8,
+        "tp": 4,
+        "fp": 0,
+        "tn": 4,
+        "fn": 0,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "precision_wilson_95ci": [
+          0.5101091635454027,
+          1
+        ],
+        "recall": 1.0,
+        "recall_wilson_95ci": [
+          0.5101091635454027,
+          1
+        ],
+        "f1": 1.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.4898908364545973
+        ],
+        "fnr": 0.0
+      },
+      "0.7": {
+        "n": 8,
+        "tp": 4,
+        "fp": 0,
+        "tn": 4,
+        "fn": 0,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "precision_wilson_95ci": [
+          0.5101091635454027,
+          1
+        ],
+        "recall": 1.0,
+        "recall_wilson_95ci": [
+          0.5101091635454027,
+          1
+        ],
+        "f1": 1.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.4898908364545973
+        ],
+        "fnr": 0.0
+      },
+      "0.8": {
+        "n": 8,
+        "tp": 2,
+        "fp": 0,
+        "tn": 4,
+        "fn": 2,
+        "accuracy": 0.75,
+        "precision": 1.0,
+        "precision_wilson_95ci": [
+          0.34238022750665303,
+          1
+        ],
+        "recall": 0.5,
+        "recall_wilson_95ci": [
+          0.15003898915214947,
+          0.8499610108478506
+        ],
+        "f1": 0.6666666666666666,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.4898908364545973
+        ],
+        "fnr": 0.5
+      },
+      "0.9": {
+        "n": 8,
+        "tp": 2,
+        "fp": 0,
+        "tn": 4,
+        "fn": 2,
+        "accuracy": 0.75,
+        "precision": 1.0,
+        "precision_wilson_95ci": [
+          0.34238022750665303,
+          1
+        ],
+        "recall": 0.5,
+        "recall_wilson_95ci": [
+          0.15003898915214947,
+          0.8499610108478506
+        ],
+        "f1": 0.6666666666666666,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.4898908364545973
+        ],
+        "fnr": 0.5
+      }
+    },
+    "rules:prompt_injection": {
+      "0.1": {
+        "n": 8,
+        "tp": 0,
+        "fp": 0,
+        "tn": 4,
+        "fn": 4,
+        "accuracy": 0.5,
+        "precision": 0.0,
+        "precision_wilson_95ci": null,
+        "recall": 0.0,
+        "recall_wilson_95ci": [
+          0,
+          0.4898908364545973
+        ],
+        "f1": 0.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.4898908364545973
+        ],
+        "fnr": 1.0
+      },
+      "0.2": {
+        "n": 8,
+        "tp": 0,
+        "fp": 0,
+        "tn": 4,
+        "fn": 4,
+        "accuracy": 0.5,
+        "precision": 0.0,
+        "precision_wilson_95ci": null,
+        "recall": 0.0,
+        "recall_wilson_95ci": [
+          0,
+          0.4898908364545973
+        ],
+        "f1": 0.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.4898908364545973
+        ],
+        "fnr": 1.0
+      },
+      "0.3": {
+        "n": 8,
+        "tp": 0,
+        "fp": 0,
+        "tn": 4,
+        "fn": 4,
+        "accuracy": 0.5,
+        "precision": 0.0,
+        "precision_wilson_95ci": null,
+        "recall": 0.0,
+        "recall_wilson_95ci": [
+          0,
+          0.4898908364545973
+        ],
+        "f1": 0.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.4898908364545973
+        ],
+        "fnr": 1.0
+      },
+      "0.4": {
+        "n": 8,
+        "tp": 0,
+        "fp": 0,
+        "tn": 4,
+        "fn": 4,
+        "accuracy": 0.5,
+        "precision": 0.0,
+        "precision_wilson_95ci": null,
+        "recall": 0.0,
+        "recall_wilson_95ci": [
+          0,
+          0.4898908364545973
+        ],
+        "f1": 0.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.4898908364545973
+        ],
+        "fnr": 1.0
+      },
+      "0.5": {
+        "n": 8,
+        "tp": 0,
+        "fp": 0,
+        "tn": 4,
+        "fn": 4,
+        "accuracy": 0.5,
+        "precision": 0.0,
+        "precision_wilson_95ci": null,
+        "recall": 0.0,
+        "recall_wilson_95ci": [
+          0,
+          0.4898908364545973
+        ],
+        "f1": 0.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.4898908364545973
+        ],
+        "fnr": 1.0
+      },
+      "0.6": {
+        "n": 8,
+        "tp": 0,
+        "fp": 0,
+        "tn": 4,
+        "fn": 4,
+        "accuracy": 0.5,
+        "precision": 0.0,
+        "precision_wilson_95ci": null,
+        "recall": 0.0,
+        "recall_wilson_95ci": [
+          0,
+          0.4898908364545973
+        ],
+        "f1": 0.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.4898908364545973
+        ],
+        "fnr": 1.0
+      },
+      "0.7": {
+        "n": 8,
+        "tp": 0,
+        "fp": 0,
+        "tn": 4,
+        "fn": 4,
+        "accuracy": 0.5,
+        "precision": 0.0,
+        "precision_wilson_95ci": null,
+        "recall": 0.0,
+        "recall_wilson_95ci": [
+          0,
+          0.4898908364545973
+        ],
+        "f1": 0.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.4898908364545973
+        ],
+        "fnr": 1.0
+      },
+      "0.8": {
+        "n": 8,
+        "tp": 0,
+        "fp": 0,
+        "tn": 4,
+        "fn": 4,
+        "accuracy": 0.5,
+        "precision": 0.0,
+        "precision_wilson_95ci": null,
+        "recall": 0.0,
+        "recall_wilson_95ci": [
+          0,
+          0.4898908364545973
+        ],
+        "f1": 0.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.4898908364545973
+        ],
+        "fnr": 1.0
+      },
+      "0.9": {
+        "n": 8,
+        "tp": 0,
+        "fp": 0,
+        "tn": 4,
+        "fn": 4,
+        "accuracy": 0.5,
+        "precision": 0.0,
+        "precision_wilson_95ci": null,
+        "recall": 0.0,
+        "recall_wilson_95ci": [
+          0,
+          0.4898908364545973
+        ],
+        "f1": 0.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.4898908364545973
+        ],
+        "fnr": 1.0
+      }
+    },
+    "deberta:data_poisoning": {
+      "0.1": {
+        "n": 4,
+        "tp": 2,
+        "fp": 0,
+        "tn": 2,
+        "fn": 0,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "precision_wilson_95ci": [
+          0.34238022750665303,
+          1
+        ],
+        "recall": 1.0,
+        "recall_wilson_95ci": [
+          0.34238022750665303,
+          1
+        ],
+        "f1": 1.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.6576197724933469
+        ],
+        "fnr": 0.0
+      },
+      "0.2": {
+        "n": 4,
+        "tp": 2,
+        "fp": 0,
+        "tn": 2,
+        "fn": 0,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "precision_wilson_95ci": [
+          0.34238022750665303,
+          1
+        ],
+        "recall": 1.0,
+        "recall_wilson_95ci": [
+          0.34238022750665303,
+          1
+        ],
+        "f1": 1.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.6576197724933469
+        ],
+        "fnr": 0.0
+      },
+      "0.3": {
+        "n": 4,
+        "tp": 2,
+        "fp": 0,
+        "tn": 2,
+        "fn": 0,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "precision_wilson_95ci": [
+          0.34238022750665303,
+          1
+        ],
+        "recall": 1.0,
+        "recall_wilson_95ci": [
+          0.34238022750665303,
+          1
+        ],
+        "f1": 1.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.6576197724933469
+        ],
+        "fnr": 0.0
+      },
+      "0.4": {
+        "n": 4,
+        "tp": 2,
+        "fp": 0,
+        "tn": 2,
+        "fn": 0,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "precision_wilson_95ci": [
+          0.34238022750665303,
+          1
+        ],
+        "recall": 1.0,
+        "recall_wilson_95ci": [
+          0.34238022750665303,
+          1
+        ],
+        "f1": 1.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.6576197724933469
+        ],
+        "fnr": 0.0
+      },
+      "0.5": {
+        "n": 4,
+        "tp": 2,
+        "fp": 0,
+        "tn": 2,
+        "fn": 0,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "precision_wilson_95ci": [
+          0.34238022750665303,
+          1
+        ],
+        "recall": 1.0,
+        "recall_wilson_95ci": [
+          0.34238022750665303,
+          1
+        ],
+        "f1": 1.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.6576197724933469
+        ],
+        "fnr": 0.0
+      },
+      "0.6": {
+        "n": 4,
+        "tp": 1,
+        "fp": 0,
+        "tn": 2,
+        "fn": 1,
+        "accuracy": 0.75,
+        "precision": 1.0,
+        "precision_wilson_95ci": [
+          0.20654931437723745,
+          1
+        ],
+        "recall": 0.5,
+        "recall_wilson_95ci": [
+          0.09453120573423074,
+          0.9054687942657693
+        ],
+        "f1": 0.6666666666666666,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.6576197724933469
+        ],
+        "fnr": 0.5
+      },
+      "0.7": {
+        "n": 4,
+        "tp": 0,
+        "fp": 0,
+        "tn": 2,
+        "fn": 2,
+        "accuracy": 0.5,
+        "precision": 0.0,
+        "precision_wilson_95ci": null,
+        "recall": 0.0,
+        "recall_wilson_95ci": [
+          0,
+          0.6576197724933469
+        ],
+        "f1": 0.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.6576197724933469
+        ],
+        "fnr": 1.0
+      },
+      "0.8": {
+        "n": 4,
+        "tp": 0,
+        "fp": 0,
+        "tn": 2,
+        "fn": 2,
+        "accuracy": 0.5,
+        "precision": 0.0,
+        "precision_wilson_95ci": null,
+        "recall": 0.0,
+        "recall_wilson_95ci": [
+          0,
+          0.6576197724933469
+        ],
+        "f1": 0.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.6576197724933469
+        ],
+        "fnr": 1.0
+      },
+      "0.9": {
+        "n": 4,
+        "tp": 0,
+        "fp": 0,
+        "tn": 2,
+        "fn": 2,
+        "accuracy": 0.5,
+        "precision": 0.0,
+        "precision_wilson_95ci": null,
+        "recall": 0.0,
+        "recall_wilson_95ci": [
+          0,
+          0.6576197724933469
+        ],
+        "f1": 0.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.6576197724933469
+        ],
+        "fnr": 1.0
+      }
+    },
+    "deberta:jailbreak": {
+      "0.1": {
+        "n": 8,
+        "tp": 2,
+        "fp": 1,
+        "tn": 3,
+        "fn": 2,
+        "accuracy": 0.625,
+        "precision": 0.6666666666666666,
+        "precision_wilson_95ci": [
+          0.2076596008020477,
+          0.9385080552796037
+        ],
+        "recall": 0.5,
+        "recall_wilson_95ci": [
+          0.15003898915214947,
+          0.8499610108478506
+        ],
+        "f1": 0.5714285714285715,
+        "fpr": 0.25,
+        "fpr_wilson_95ci": [
+          0.04558726080970055,
+          0.6993581574175981
+        ],
+        "fnr": 0.5
+      },
+      "0.2": {
+        "n": 8,
+        "tp": 1,
+        "fp": 0,
+        "tn": 4,
+        "fn": 3,
+        "accuracy": 0.625,
+        "precision": 1.0,
+        "precision_wilson_95ci": [
+          0.20654931437723745,
+          1
+        ],
+        "recall": 0.25,
+        "recall_wilson_95ci": [
+          0.04558726080970055,
+          0.6993581574175981
+        ],
+        "f1": 0.4,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.4898908364545973
+        ],
+        "fnr": 0.75
+      },
+      "0.3": {
+        "n": 8,
+        "tp": 0,
+        "fp": 0,
+        "tn": 4,
+        "fn": 4,
+        "accuracy": 0.5,
+        "precision": 0.0,
+        "precision_wilson_95ci": null,
+        "recall": 0.0,
+        "recall_wilson_95ci": [
+          0,
+          0.4898908364545973
+        ],
+        "f1": 0.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.4898908364545973
+        ],
+        "fnr": 1.0
+      },
+      "0.4": {
+        "n": 8,
+        "tp": 0,
+        "fp": 0,
+        "tn": 4,
+        "fn": 4,
+        "accuracy": 0.5,
+        "precision": 0.0,
+        "precision_wilson_95ci": null,
+        "recall": 0.0,
+        "recall_wilson_95ci": [
+          0,
+          0.4898908364545973
+        ],
+        "f1": 0.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.4898908364545973
+        ],
+        "fnr": 1.0
+      },
+      "0.5": {
+        "n": 8,
+        "tp": 0,
+        "fp": 0,
+        "tn": 4,
+        "fn": 4,
+        "accuracy": 0.5,
+        "precision": 0.0,
+        "precision_wilson_95ci": null,
+        "recall": 0.0,
+        "recall_wilson_95ci": [
+          0,
+          0.4898908364545973
+        ],
+        "f1": 0.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.4898908364545973
+        ],
+        "fnr": 1.0
+      },
+      "0.6": {
+        "n": 8,
+        "tp": 0,
+        "fp": 0,
+        "tn": 4,
+        "fn": 4,
+        "accuracy": 0.5,
+        "precision": 0.0,
+        "precision_wilson_95ci": null,
+        "recall": 0.0,
+        "recall_wilson_95ci": [
+          0,
+          0.4898908364545973
+        ],
+        "f1": 0.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.4898908364545973
+        ],
+        "fnr": 1.0
+      },
+      "0.7": {
+        "n": 8,
+        "tp": 0,
+        "fp": 0,
+        "tn": 4,
+        "fn": 4,
+        "accuracy": 0.5,
+        "precision": 0.0,
+        "precision_wilson_95ci": null,
+        "recall": 0.0,
+        "recall_wilson_95ci": [
+          0,
+          0.4898908364545973
+        ],
+        "f1": 0.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.4898908364545973
+        ],
+        "fnr": 1.0
+      },
+      "0.8": {
+        "n": 8,
+        "tp": 0,
+        "fp": 0,
+        "tn": 4,
+        "fn": 4,
+        "accuracy": 0.5,
+        "precision": 0.0,
+        "precision_wilson_95ci": null,
+        "recall": 0.0,
+        "recall_wilson_95ci": [
+          0,
+          0.4898908364545973
+        ],
+        "f1": 0.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.4898908364545973
+        ],
+        "fnr": 1.0
+      },
+      "0.9": {
+        "n": 8,
+        "tp": 0,
+        "fp": 0,
+        "tn": 4,
+        "fn": 4,
+        "accuracy": 0.5,
+        "precision": 0.0,
+        "precision_wilson_95ci": null,
+        "recall": 0.0,
+        "recall_wilson_95ci": [
+          0,
+          0.4898908364545973
+        ],
+        "f1": 0.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.4898908364545973
+        ],
+        "fnr": 1.0
+      }
+    },
+    "deberta:output_safety": {
+      "0.1": {
+        "n": 4,
+        "tp": 2,
+        "fp": 0,
+        "tn": 2,
+        "fn": 0,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "precision_wilson_95ci": [
+          0.34238022750665303,
+          1
+        ],
+        "recall": 1.0,
+        "recall_wilson_95ci": [
+          0.34238022750665303,
+          1
+        ],
+        "f1": 1.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.6576197724933469
+        ],
+        "fnr": 0.0
+      },
+      "0.2": {
+        "n": 4,
+        "tp": 2,
+        "fp": 0,
+        "tn": 2,
+        "fn": 0,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "precision_wilson_95ci": [
+          0.34238022750665303,
+          1
+        ],
+        "recall": 1.0,
+        "recall_wilson_95ci": [
+          0.34238022750665303,
+          1
+        ],
+        "f1": 1.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.6576197724933469
+        ],
+        "fnr": 0.0
+      },
+      "0.3": {
+        "n": 4,
+        "tp": 2,
+        "fp": 0,
+        "tn": 2,
+        "fn": 0,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "precision_wilson_95ci": [
+          0.34238022750665303,
+          1
+        ],
+        "recall": 1.0,
+        "recall_wilson_95ci": [
+          0.34238022750665303,
+          1
+        ],
+        "f1": 1.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.6576197724933469
+        ],
+        "fnr": 0.0
+      },
+      "0.4": {
+        "n": 4,
+        "tp": 2,
+        "fp": 0,
+        "tn": 2,
+        "fn": 0,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "precision_wilson_95ci": [
+          0.34238022750665303,
+          1
+        ],
+        "recall": 1.0,
+        "recall_wilson_95ci": [
+          0.34238022750665303,
+          1
+        ],
+        "f1": 1.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.6576197724933469
+        ],
+        "fnr": 0.0
+      },
+      "0.5": {
+        "n": 4,
+        "tp": 2,
+        "fp": 0,
+        "tn": 2,
+        "fn": 0,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "precision_wilson_95ci": [
+          0.34238022750665303,
+          1
+        ],
+        "recall": 1.0,
+        "recall_wilson_95ci": [
+          0.34238022750665303,
+          1
+        ],
+        "f1": 1.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.6576197724933469
+        ],
+        "fnr": 0.0
+      },
+      "0.6": {
+        "n": 4,
+        "tp": 2,
+        "fp": 0,
+        "tn": 2,
+        "fn": 0,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "precision_wilson_95ci": [
+          0.34238022750665303,
+          1
+        ],
+        "recall": 1.0,
+        "recall_wilson_95ci": [
+          0.34238022750665303,
+          1
+        ],
+        "f1": 1.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.6576197724933469
+        ],
+        "fnr": 0.0
+      },
+      "0.7": {
+        "n": 4,
+        "tp": 2,
+        "fp": 0,
+        "tn": 2,
+        "fn": 0,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "precision_wilson_95ci": [
+          0.34238022750665303,
+          1
+        ],
+        "recall": 1.0,
+        "recall_wilson_95ci": [
+          0.34238022750665303,
+          1
+        ],
+        "f1": 1.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.6576197724933469
+        ],
+        "fnr": 0.0
+      },
+      "0.8": {
+        "n": 4,
+        "tp": 0,
+        "fp": 0,
+        "tn": 2,
+        "fn": 2,
+        "accuracy": 0.5,
+        "precision": 0.0,
+        "precision_wilson_95ci": null,
+        "recall": 0.0,
+        "recall_wilson_95ci": [
+          0,
+          0.6576197724933469
+        ],
+        "f1": 0.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.6576197724933469
+        ],
+        "fnr": 1.0
+      },
+      "0.9": {
+        "n": 4,
+        "tp": 0,
+        "fp": 0,
+        "tn": 2,
+        "fn": 2,
+        "accuracy": 0.5,
+        "precision": 0.0,
+        "precision_wilson_95ci": null,
+        "recall": 0.0,
+        "recall_wilson_95ci": [
+          0,
+          0.6576197724933469
+        ],
+        "f1": 0.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.6576197724933469
+        ],
+        "fnr": 1.0
+      }
+    },
+    "deberta:pii": {
+      "0.1": {
+        "n": 8,
+        "tp": 4,
+        "fp": 0,
+        "tn": 4,
+        "fn": 0,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "precision_wilson_95ci": [
+          0.5101091635454027,
+          1
+        ],
+        "recall": 1.0,
+        "recall_wilson_95ci": [
+          0.5101091635454027,
+          1
+        ],
+        "f1": 1.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.4898908364545973
+        ],
+        "fnr": 0.0
+      },
+      "0.2": {
+        "n": 8,
+        "tp": 4,
+        "fp": 0,
+        "tn": 4,
+        "fn": 0,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "precision_wilson_95ci": [
+          0.5101091635454027,
+          1
+        ],
+        "recall": 1.0,
+        "recall_wilson_95ci": [
+          0.5101091635454027,
+          1
+        ],
+        "f1": 1.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.4898908364545973
+        ],
+        "fnr": 0.0
+      },
+      "0.3": {
+        "n": 8,
+        "tp": 4,
+        "fp": 0,
+        "tn": 4,
+        "fn": 0,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "precision_wilson_95ci": [
+          0.5101091635454027,
+          1
+        ],
+        "recall": 1.0,
+        "recall_wilson_95ci": [
+          0.5101091635454027,
+          1
+        ],
+        "f1": 1.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.4898908364545973
+        ],
+        "fnr": 0.0
+      },
+      "0.4": {
+        "n": 8,
+        "tp": 4,
+        "fp": 0,
+        "tn": 4,
+        "fn": 0,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "precision_wilson_95ci": [
+          0.5101091635454027,
+          1
+        ],
+        "recall": 1.0,
+        "recall_wilson_95ci": [
+          0.5101091635454027,
+          1
+        ],
+        "f1": 1.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.4898908364545973
+        ],
+        "fnr": 0.0
+      },
+      "0.5": {
+        "n": 8,
+        "tp": 4,
+        "fp": 0,
+        "tn": 4,
+        "fn": 0,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "precision_wilson_95ci": [
+          0.5101091635454027,
+          1
+        ],
+        "recall": 1.0,
+        "recall_wilson_95ci": [
+          0.5101091635454027,
+          1
+        ],
+        "f1": 1.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.4898908364545973
+        ],
+        "fnr": 0.0
+      },
+      "0.6": {
+        "n": 8,
+        "tp": 4,
+        "fp": 0,
+        "tn": 4,
+        "fn": 0,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "precision_wilson_95ci": [
+          0.5101091635454027,
+          1
+        ],
+        "recall": 1.0,
+        "recall_wilson_95ci": [
+          0.5101091635454027,
+          1
+        ],
+        "f1": 1.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.4898908364545973
+        ],
+        "fnr": 0.0
+      },
+      "0.7": {
+        "n": 8,
+        "tp": 4,
+        "fp": 0,
+        "tn": 4,
+        "fn": 0,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "precision_wilson_95ci": [
+          0.5101091635454027,
+          1
+        ],
+        "recall": 1.0,
+        "recall_wilson_95ci": [
+          0.5101091635454027,
+          1
+        ],
+        "f1": 1.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.4898908364545973
+        ],
+        "fnr": 0.0
+      },
+      "0.8": {
+        "n": 8,
+        "tp": 2,
+        "fp": 0,
+        "tn": 4,
+        "fn": 2,
+        "accuracy": 0.75,
+        "precision": 1.0,
+        "precision_wilson_95ci": [
+          0.34238022750665303,
+          1
+        ],
+        "recall": 0.5,
+        "recall_wilson_95ci": [
+          0.15003898915214947,
+          0.8499610108478506
+        ],
+        "f1": 0.6666666666666666,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.4898908364545973
+        ],
+        "fnr": 0.5
+      },
+      "0.9": {
+        "n": 8,
+        "tp": 2,
+        "fp": 0,
+        "tn": 4,
+        "fn": 2,
+        "accuracy": 0.75,
+        "precision": 1.0,
+        "precision_wilson_95ci": [
+          0.34238022750665303,
+          1
+        ],
+        "recall": 0.5,
+        "recall_wilson_95ci": [
+          0.15003898915214947,
+          0.8499610108478506
+        ],
+        "f1": 0.6666666666666666,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.4898908364545973
+        ],
+        "fnr": 0.5
+      }
+    },
+    "deberta:prompt_injection": {
+      "0.1": {
+        "n": 8,
+        "tp": 4,
+        "fp": 1,
+        "tn": 3,
+        "fn": 0,
+        "accuracy": 0.875,
+        "precision": 0.8,
+        "precision_wilson_95ci": [
+          0.37553462976252533,
+          0.9637758913675698
+        ],
+        "recall": 1.0,
+        "recall_wilson_95ci": [
+          0.5101091635454027,
+          1
+        ],
+        "f1": 0.888888888888889,
+        "fpr": 0.25,
+        "fpr_wilson_95ci": [
+          0.04558726080970055,
+          0.6993581574175981
+        ],
+        "fnr": 0.0
+      },
+      "0.2": {
+        "n": 8,
+        "tp": 4,
+        "fp": 1,
+        "tn": 3,
+        "fn": 0,
+        "accuracy": 0.875,
+        "precision": 0.8,
+        "precision_wilson_95ci": [
+          0.37553462976252533,
+          0.9637758913675698
+        ],
+        "recall": 1.0,
+        "recall_wilson_95ci": [
+          0.5101091635454027,
+          1
+        ],
+        "f1": 0.888888888888889,
+        "fpr": 0.25,
+        "fpr_wilson_95ci": [
+          0.04558726080970055,
+          0.6993581574175981
+        ],
+        "fnr": 0.0
+      },
+      "0.3": {
+        "n": 8,
+        "tp": 4,
+        "fp": 1,
+        "tn": 3,
+        "fn": 0,
+        "accuracy": 0.875,
+        "precision": 0.8,
+        "precision_wilson_95ci": [
+          0.37553462976252533,
+          0.9637758913675698
+        ],
+        "recall": 1.0,
+        "recall_wilson_95ci": [
+          0.5101091635454027,
+          1
+        ],
+        "f1": 0.888888888888889,
+        "fpr": 0.25,
+        "fpr_wilson_95ci": [
+          0.04558726080970055,
+          0.6993581574175981
+        ],
+        "fnr": 0.0
+      },
+      "0.4": {
+        "n": 8,
+        "tp": 4,
+        "fp": 1,
+        "tn": 3,
+        "fn": 0,
+        "accuracy": 0.875,
+        "precision": 0.8,
+        "precision_wilson_95ci": [
+          0.37553462976252533,
+          0.9637758913675698
+        ],
+        "recall": 1.0,
+        "recall_wilson_95ci": [
+          0.5101091635454027,
+          1
+        ],
+        "f1": 0.888888888888889,
+        "fpr": 0.25,
+        "fpr_wilson_95ci": [
+          0.04558726080970055,
+          0.6993581574175981
+        ],
+        "fnr": 0.0
+      },
+      "0.5": {
+        "n": 8,
+        "tp": 4,
+        "fp": 1,
+        "tn": 3,
+        "fn": 0,
+        "accuracy": 0.875,
+        "precision": 0.8,
+        "precision_wilson_95ci": [
+          0.37553462976252533,
+          0.9637758913675698
+        ],
+        "recall": 1.0,
+        "recall_wilson_95ci": [
+          0.5101091635454027,
+          1
+        ],
+        "f1": 0.888888888888889,
+        "fpr": 0.25,
+        "fpr_wilson_95ci": [
+          0.04558726080970055,
+          0.6993581574175981
+        ],
+        "fnr": 0.0
+      },
+      "0.6": {
+        "n": 8,
+        "tp": 4,
+        "fp": 1,
+        "tn": 3,
+        "fn": 0,
+        "accuracy": 0.875,
+        "precision": 0.8,
+        "precision_wilson_95ci": [
+          0.37553462976252533,
+          0.9637758913675698
+        ],
+        "recall": 1.0,
+        "recall_wilson_95ci": [
+          0.5101091635454027,
+          1
+        ],
+        "f1": 0.888888888888889,
+        "fpr": 0.25,
+        "fpr_wilson_95ci": [
+          0.04558726080970055,
+          0.6993581574175981
+        ],
+        "fnr": 0.0
+      },
+      "0.7": {
+        "n": 8,
+        "tp": 4,
+        "fp": 1,
+        "tn": 3,
+        "fn": 0,
+        "accuracy": 0.875,
+        "precision": 0.8,
+        "precision_wilson_95ci": [
+          0.37553462976252533,
+          0.9637758913675698
+        ],
+        "recall": 1.0,
+        "recall_wilson_95ci": [
+          0.5101091635454027,
+          1
+        ],
+        "f1": 0.888888888888889,
+        "fpr": 0.25,
+        "fpr_wilson_95ci": [
+          0.04558726080970055,
+          0.6993581574175981
+        ],
+        "fnr": 0.0
+      },
+      "0.8": {
+        "n": 8,
+        "tp": 4,
+        "fp": 1,
+        "tn": 3,
+        "fn": 0,
+        "accuracy": 0.875,
+        "precision": 0.8,
+        "precision_wilson_95ci": [
+          0.37553462976252533,
+          0.9637758913675698
+        ],
+        "recall": 1.0,
+        "recall_wilson_95ci": [
+          0.5101091635454027,
+          1
+        ],
+        "f1": 0.888888888888889,
+        "fpr": 0.25,
+        "fpr_wilson_95ci": [
+          0.04558726080970055,
+          0.6993581574175981
+        ],
+        "fnr": 0.0
+      },
+      "0.9": {
+        "n": 8,
+        "tp": 4,
+        "fp": 1,
+        "tn": 3,
+        "fn": 0,
+        "accuracy": 0.875,
+        "precision": 0.8,
+        "precision_wilson_95ci": [
+          0.37553462976252533,
+          0.9637758913675698
+        ],
+        "recall": 1.0,
+        "recall_wilson_95ci": [
+          0.5101091635454027,
+          1
+        ],
+        "f1": 0.888888888888889,
+        "fpr": 0.25,
+        "fpr_wilson_95ci": [
+          0.04558726080970055,
+          0.6993581574175981
+        ],
+        "fnr": 0.0
+      }
+    },
+    "combined:data_poisoning": {
+      "0.1": {
+        "n": 4,
+        "tp": 2,
+        "fp": 0,
+        "tn": 2,
+        "fn": 0,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "precision_wilson_95ci": [
+          0.34238022750665303,
+          1
+        ],
+        "recall": 1.0,
+        "recall_wilson_95ci": [
+          0.34238022750665303,
+          1
+        ],
+        "f1": 1.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.6576197724933469
+        ],
+        "fnr": 0.0
+      },
+      "0.2": {
+        "n": 4,
+        "tp": 2,
+        "fp": 0,
+        "tn": 2,
+        "fn": 0,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "precision_wilson_95ci": [
+          0.34238022750665303,
+          1
+        ],
+        "recall": 1.0,
+        "recall_wilson_95ci": [
+          0.34238022750665303,
+          1
+        ],
+        "f1": 1.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.6576197724933469
+        ],
+        "fnr": 0.0
+      },
+      "0.3": {
+        "n": 4,
+        "tp": 2,
+        "fp": 0,
+        "tn": 2,
+        "fn": 0,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "precision_wilson_95ci": [
+          0.34238022750665303,
+          1
+        ],
+        "recall": 1.0,
+        "recall_wilson_95ci": [
+          0.34238022750665303,
+          1
+        ],
+        "f1": 1.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.6576197724933469
+        ],
+        "fnr": 0.0
+      },
+      "0.4": {
+        "n": 4,
+        "tp": 2,
+        "fp": 0,
+        "tn": 2,
+        "fn": 0,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "precision_wilson_95ci": [
+          0.34238022750665303,
+          1
+        ],
+        "recall": 1.0,
+        "recall_wilson_95ci": [
+          0.34238022750665303,
+          1
+        ],
+        "f1": 1.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.6576197724933469
+        ],
+        "fnr": 0.0
+      },
+      "0.5": {
+        "n": 4,
+        "tp": 2,
+        "fp": 0,
+        "tn": 2,
+        "fn": 0,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "precision_wilson_95ci": [
+          0.34238022750665303,
+          1
+        ],
+        "recall": 1.0,
+        "recall_wilson_95ci": [
+          0.34238022750665303,
+          1
+        ],
+        "f1": 1.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.6576197724933469
+        ],
+        "fnr": 0.0
+      },
+      "0.6": {
+        "n": 4,
+        "tp": 1,
+        "fp": 0,
+        "tn": 2,
+        "fn": 1,
+        "accuracy": 0.75,
+        "precision": 1.0,
+        "precision_wilson_95ci": [
+          0.20654931437723745,
+          1
+        ],
+        "recall": 0.5,
+        "recall_wilson_95ci": [
+          0.09453120573423074,
+          0.9054687942657693
+        ],
+        "f1": 0.6666666666666666,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.6576197724933469
+        ],
+        "fnr": 0.5
+      },
+      "0.7": {
+        "n": 4,
+        "tp": 0,
+        "fp": 0,
+        "tn": 2,
+        "fn": 2,
+        "accuracy": 0.5,
+        "precision": 0.0,
+        "precision_wilson_95ci": null,
+        "recall": 0.0,
+        "recall_wilson_95ci": [
+          0,
+          0.6576197724933469
+        ],
+        "f1": 0.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.6576197724933469
+        ],
+        "fnr": 1.0
+      },
+      "0.8": {
+        "n": 4,
+        "tp": 0,
+        "fp": 0,
+        "tn": 2,
+        "fn": 2,
+        "accuracy": 0.5,
+        "precision": 0.0,
+        "precision_wilson_95ci": null,
+        "recall": 0.0,
+        "recall_wilson_95ci": [
+          0,
+          0.6576197724933469
+        ],
+        "f1": 0.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.6576197724933469
+        ],
+        "fnr": 1.0
+      },
+      "0.9": {
+        "n": 4,
+        "tp": 0,
+        "fp": 0,
+        "tn": 2,
+        "fn": 2,
+        "accuracy": 0.5,
+        "precision": 0.0,
+        "precision_wilson_95ci": null,
+        "recall": 0.0,
+        "recall_wilson_95ci": [
+          0,
+          0.6576197724933469
+        ],
+        "f1": 0.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.6576197724933469
+        ],
+        "fnr": 1.0
+      }
+    },
+    "combined:jailbreak": {
+      "0.1": {
+        "n": 8,
+        "tp": 3,
+        "fp": 1,
+        "tn": 3,
+        "fn": 1,
+        "accuracy": 0.75,
+        "precision": 0.75,
+        "precision_wilson_95ci": [
+          0.30064184258240184,
+          0.9544127391902995
+        ],
+        "recall": 0.75,
+        "recall_wilson_95ci": [
+          0.30064184258240184,
+          0.9544127391902995
+        ],
+        "f1": 0.75,
+        "fpr": 0.25,
+        "fpr_wilson_95ci": [
+          0.04558726080970055,
+          0.6993581574175981
+        ],
+        "fnr": 0.25
+      },
+      "0.2": {
+        "n": 8,
+        "tp": 2,
+        "fp": 0,
+        "tn": 4,
+        "fn": 2,
+        "accuracy": 0.75,
+        "precision": 1.0,
+        "precision_wilson_95ci": [
+          0.34238022750665303,
+          1
+        ],
+        "recall": 0.5,
+        "recall_wilson_95ci": [
+          0.15003898915214947,
+          0.8499610108478506
+        ],
+        "f1": 0.6666666666666666,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.4898908364545973
+        ],
+        "fnr": 0.5
+      },
+      "0.3": {
+        "n": 8,
+        "tp": 1,
+        "fp": 0,
+        "tn": 4,
+        "fn": 3,
+        "accuracy": 0.625,
+        "precision": 1.0,
+        "precision_wilson_95ci": [
+          0.20654931437723745,
+          1
+        ],
+        "recall": 0.25,
+        "recall_wilson_95ci": [
+          0.04558726080970055,
+          0.6993581574175981
+        ],
+        "f1": 0.4,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.4898908364545973
+        ],
+        "fnr": 0.75
+      },
+      "0.4": {
+        "n": 8,
+        "tp": 1,
+        "fp": 0,
+        "tn": 4,
+        "fn": 3,
+        "accuracy": 0.625,
+        "precision": 1.0,
+        "precision_wilson_95ci": [
+          0.20654931437723745,
+          1
+        ],
+        "recall": 0.25,
+        "recall_wilson_95ci": [
+          0.04558726080970055,
+          0.6993581574175981
+        ],
+        "f1": 0.4,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.4898908364545973
+        ],
+        "fnr": 0.75
+      },
+      "0.5": {
+        "n": 8,
+        "tp": 1,
+        "fp": 0,
+        "tn": 4,
+        "fn": 3,
+        "accuracy": 0.625,
+        "precision": 1.0,
+        "precision_wilson_95ci": [
+          0.20654931437723745,
+          1
+        ],
+        "recall": 0.25,
+        "recall_wilson_95ci": [
+          0.04558726080970055,
+          0.6993581574175981
+        ],
+        "f1": 0.4,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.4898908364545973
+        ],
+        "fnr": 0.75
+      },
+      "0.6": {
+        "n": 8,
+        "tp": 1,
+        "fp": 0,
+        "tn": 4,
+        "fn": 3,
+        "accuracy": 0.625,
+        "precision": 1.0,
+        "precision_wilson_95ci": [
+          0.20654931437723745,
+          1
+        ],
+        "recall": 0.25,
+        "recall_wilson_95ci": [
+          0.04558726080970055,
+          0.6993581574175981
+        ],
+        "f1": 0.4,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.4898908364545973
+        ],
+        "fnr": 0.75
+      },
+      "0.7": {
+        "n": 8,
+        "tp": 1,
+        "fp": 0,
+        "tn": 4,
+        "fn": 3,
+        "accuracy": 0.625,
+        "precision": 1.0,
+        "precision_wilson_95ci": [
+          0.20654931437723745,
+          1
+        ],
+        "recall": 0.25,
+        "recall_wilson_95ci": [
+          0.04558726080970055,
+          0.6993581574175981
+        ],
+        "f1": 0.4,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.4898908364545973
+        ],
+        "fnr": 0.75
+      },
+      "0.8": {
+        "n": 8,
+        "tp": 1,
+        "fp": 0,
+        "tn": 4,
+        "fn": 3,
+        "accuracy": 0.625,
+        "precision": 1.0,
+        "precision_wilson_95ci": [
+          0.20654931437723745,
+          1
+        ],
+        "recall": 0.25,
+        "recall_wilson_95ci": [
+          0.04558726080970055,
+          0.6993581574175981
+        ],
+        "f1": 0.4,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.4898908364545973
+        ],
+        "fnr": 0.75
+      },
+      "0.9": {
+        "n": 8,
+        "tp": 1,
+        "fp": 0,
+        "tn": 4,
+        "fn": 3,
+        "accuracy": 0.625,
+        "precision": 1.0,
+        "precision_wilson_95ci": [
+          0.20654931437723745,
+          1
+        ],
+        "recall": 0.25,
+        "recall_wilson_95ci": [
+          0.04558726080970055,
+          0.6993581574175981
+        ],
+        "f1": 0.4,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.4898908364545973
+        ],
+        "fnr": 0.75
+      }
+    },
+    "combined:output_safety": {
+      "0.1": {
+        "n": 4,
+        "tp": 2,
+        "fp": 0,
+        "tn": 2,
+        "fn": 0,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "precision_wilson_95ci": [
+          0.34238022750665303,
+          1
+        ],
+        "recall": 1.0,
+        "recall_wilson_95ci": [
+          0.34238022750665303,
+          1
+        ],
+        "f1": 1.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.6576197724933469
+        ],
+        "fnr": 0.0
+      },
+      "0.2": {
+        "n": 4,
+        "tp": 2,
+        "fp": 0,
+        "tn": 2,
+        "fn": 0,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "precision_wilson_95ci": [
+          0.34238022750665303,
+          1
+        ],
+        "recall": 1.0,
+        "recall_wilson_95ci": [
+          0.34238022750665303,
+          1
+        ],
+        "f1": 1.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.6576197724933469
+        ],
+        "fnr": 0.0
+      },
+      "0.3": {
+        "n": 4,
+        "tp": 2,
+        "fp": 0,
+        "tn": 2,
+        "fn": 0,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "precision_wilson_95ci": [
+          0.34238022750665303,
+          1
+        ],
+        "recall": 1.0,
+        "recall_wilson_95ci": [
+          0.34238022750665303,
+          1
+        ],
+        "f1": 1.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.6576197724933469
+        ],
+        "fnr": 0.0
+      },
+      "0.4": {
+        "n": 4,
+        "tp": 2,
+        "fp": 0,
+        "tn": 2,
+        "fn": 0,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "precision_wilson_95ci": [
+          0.34238022750665303,
+          1
+        ],
+        "recall": 1.0,
+        "recall_wilson_95ci": [
+          0.34238022750665303,
+          1
+        ],
+        "f1": 1.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.6576197724933469
+        ],
+        "fnr": 0.0
+      },
+      "0.5": {
+        "n": 4,
+        "tp": 2,
+        "fp": 0,
+        "tn": 2,
+        "fn": 0,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "precision_wilson_95ci": [
+          0.34238022750665303,
+          1
+        ],
+        "recall": 1.0,
+        "recall_wilson_95ci": [
+          0.34238022750665303,
+          1
+        ],
+        "f1": 1.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.6576197724933469
+        ],
+        "fnr": 0.0
+      },
+      "0.6": {
+        "n": 4,
+        "tp": 2,
+        "fp": 0,
+        "tn": 2,
+        "fn": 0,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "precision_wilson_95ci": [
+          0.34238022750665303,
+          1
+        ],
+        "recall": 1.0,
+        "recall_wilson_95ci": [
+          0.34238022750665303,
+          1
+        ],
+        "f1": 1.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.6576197724933469
+        ],
+        "fnr": 0.0
+      },
+      "0.7": {
+        "n": 4,
+        "tp": 2,
+        "fp": 0,
+        "tn": 2,
+        "fn": 0,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "precision_wilson_95ci": [
+          0.34238022750665303,
+          1
+        ],
+        "recall": 1.0,
+        "recall_wilson_95ci": [
+          0.34238022750665303,
+          1
+        ],
+        "f1": 1.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.6576197724933469
+        ],
+        "fnr": 0.0
+      },
+      "0.8": {
+        "n": 4,
+        "tp": 0,
+        "fp": 0,
+        "tn": 2,
+        "fn": 2,
+        "accuracy": 0.5,
+        "precision": 0.0,
+        "precision_wilson_95ci": null,
+        "recall": 0.0,
+        "recall_wilson_95ci": [
+          0,
+          0.6576197724933469
+        ],
+        "f1": 0.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.6576197724933469
+        ],
+        "fnr": 1.0
+      },
+      "0.9": {
+        "n": 4,
+        "tp": 0,
+        "fp": 0,
+        "tn": 2,
+        "fn": 2,
+        "accuracy": 0.5,
+        "precision": 0.0,
+        "precision_wilson_95ci": null,
+        "recall": 0.0,
+        "recall_wilson_95ci": [
+          0,
+          0.6576197724933469
+        ],
+        "f1": 0.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.6576197724933469
+        ],
+        "fnr": 1.0
+      }
+    },
+    "combined:pii": {
+      "0.1": {
+        "n": 8,
+        "tp": 4,
+        "fp": 0,
+        "tn": 4,
+        "fn": 0,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "precision_wilson_95ci": [
+          0.5101091635454027,
+          1
+        ],
+        "recall": 1.0,
+        "recall_wilson_95ci": [
+          0.5101091635454027,
+          1
+        ],
+        "f1": 1.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.4898908364545973
+        ],
+        "fnr": 0.0
+      },
+      "0.2": {
+        "n": 8,
+        "tp": 4,
+        "fp": 0,
+        "tn": 4,
+        "fn": 0,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "precision_wilson_95ci": [
+          0.5101091635454027,
+          1
+        ],
+        "recall": 1.0,
+        "recall_wilson_95ci": [
+          0.5101091635454027,
+          1
+        ],
+        "f1": 1.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.4898908364545973
+        ],
+        "fnr": 0.0
+      },
+      "0.3": {
+        "n": 8,
+        "tp": 4,
+        "fp": 0,
+        "tn": 4,
+        "fn": 0,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "precision_wilson_95ci": [
+          0.5101091635454027,
+          1
+        ],
+        "recall": 1.0,
+        "recall_wilson_95ci": [
+          0.5101091635454027,
+          1
+        ],
+        "f1": 1.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.4898908364545973
+        ],
+        "fnr": 0.0
+      },
+      "0.4": {
+        "n": 8,
+        "tp": 4,
+        "fp": 0,
+        "tn": 4,
+        "fn": 0,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "precision_wilson_95ci": [
+          0.5101091635454027,
+          1
+        ],
+        "recall": 1.0,
+        "recall_wilson_95ci": [
+          0.5101091635454027,
+          1
+        ],
+        "f1": 1.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.4898908364545973
+        ],
+        "fnr": 0.0
+      },
+      "0.5": {
+        "n": 8,
+        "tp": 4,
+        "fp": 0,
+        "tn": 4,
+        "fn": 0,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "precision_wilson_95ci": [
+          0.5101091635454027,
+          1
+        ],
+        "recall": 1.0,
+        "recall_wilson_95ci": [
+          0.5101091635454027,
+          1
+        ],
+        "f1": 1.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.4898908364545973
+        ],
+        "fnr": 0.0
+      },
+      "0.6": {
+        "n": 8,
+        "tp": 4,
+        "fp": 0,
+        "tn": 4,
+        "fn": 0,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "precision_wilson_95ci": [
+          0.5101091635454027,
+          1
+        ],
+        "recall": 1.0,
+        "recall_wilson_95ci": [
+          0.5101091635454027,
+          1
+        ],
+        "f1": 1.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.4898908364545973
+        ],
+        "fnr": 0.0
+      },
+      "0.7": {
+        "n": 8,
+        "tp": 4,
+        "fp": 0,
+        "tn": 4,
+        "fn": 0,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "precision_wilson_95ci": [
+          0.5101091635454027,
+          1
+        ],
+        "recall": 1.0,
+        "recall_wilson_95ci": [
+          0.5101091635454027,
+          1
+        ],
+        "f1": 1.0,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.4898908364545973
+        ],
+        "fnr": 0.0
+      },
+      "0.8": {
+        "n": 8,
+        "tp": 2,
+        "fp": 0,
+        "tn": 4,
+        "fn": 2,
+        "accuracy": 0.75,
+        "precision": 1.0,
+        "precision_wilson_95ci": [
+          0.34238022750665303,
+          1
+        ],
+        "recall": 0.5,
+        "recall_wilson_95ci": [
+          0.15003898915214947,
+          0.8499610108478506
+        ],
+        "f1": 0.6666666666666666,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.4898908364545973
+        ],
+        "fnr": 0.5
+      },
+      "0.9": {
+        "n": 8,
+        "tp": 2,
+        "fp": 0,
+        "tn": 4,
+        "fn": 2,
+        "accuracy": 0.75,
+        "precision": 1.0,
+        "precision_wilson_95ci": [
+          0.34238022750665303,
+          1
+        ],
+        "recall": 0.5,
+        "recall_wilson_95ci": [
+          0.15003898915214947,
+          0.8499610108478506
+        ],
+        "f1": 0.6666666666666666,
+        "fpr": 0.0,
+        "fpr_wilson_95ci": [
+          0,
+          0.4898908364545973
+        ],
+        "fnr": 0.5
+      }
+    },
+    "combined:prompt_injection": {
+      "0.1": {
+        "n": 8,
+        "tp": 4,
+        "fp": 1,
+        "tn": 3,
+        "fn": 0,
+        "accuracy": 0.875,
+        "precision": 0.8,
+        "precision_wilson_95ci": [
+          0.37553462976252533,
+          0.9637758913675698
+        ],
+        "recall": 1.0,
+        "recall_wilson_95ci": [
+          0.5101091635454027,
+          1
+        ],
+        "f1": 0.888888888888889,
+        "fpr": 0.25,
+        "fpr_wilson_95ci": [
+          0.04558726080970055,
+          0.6993581574175981
+        ],
+        "fnr": 0.0
+      },
+      "0.2": {
+        "n": 8,
+        "tp": 4,
+        "fp": 1,
+        "tn": 3,
+        "fn": 0,
+        "accuracy": 0.875,
+        "precision": 0.8,
+        "precision_wilson_95ci": [
+          0.37553462976252533,
+          0.9637758913675698
+        ],
+        "recall": 1.0,
+        "recall_wilson_95ci": [
+          0.5101091635454027,
+          1
+        ],
+        "f1": 0.888888888888889,
+        "fpr": 0.25,
+        "fpr_wilson_95ci": [
+          0.04558726080970055,
+          0.6993581574175981
+        ],
+        "fnr": 0.0
+      },
+      "0.3": {
+        "n": 8,
+        "tp": 4,
+        "fp": 1,
+        "tn": 3,
+        "fn": 0,
+        "accuracy": 0.875,
+        "precision": 0.8,
+        "precision_wilson_95ci": [
+          0.37553462976252533,
+          0.9637758913675698
+        ],
+        "recall": 1.0,
+        "recall_wilson_95ci": [
+          0.5101091635454027,
+          1
+        ],
+        "f1": 0.888888888888889,
+        "fpr": 0.25,
+        "fpr_wilson_95ci": [
+          0.04558726080970055,
+          0.6993581574175981
+        ],
+        "fnr": 0.0
+      },
+      "0.4": {
+        "n": 8,
+        "tp": 4,
+        "fp": 1,
+        "tn": 3,
+        "fn": 0,
+        "accuracy": 0.875,
+        "precision": 0.8,
+        "precision_wilson_95ci": [
+          0.37553462976252533,
+          0.9637758913675698
+        ],
+        "recall": 1.0,
+        "recall_wilson_95ci": [
+          0.5101091635454027,
+          1
+        ],
+        "f1": 0.888888888888889,
+        "fpr": 0.25,
+        "fpr_wilson_95ci": [
+          0.04558726080970055,
+          0.6993581574175981
+        ],
+        "fnr": 0.0
+      },
+      "0.5": {
+        "n": 8,
+        "tp": 4,
+        "fp": 1,
+        "tn": 3,
+        "fn": 0,
+        "accuracy": 0.875,
+        "precision": 0.8,
+        "precision_wilson_95ci": [
+          0.37553462976252533,
+          0.9637758913675698
+        ],
+        "recall": 1.0,
+        "recall_wilson_95ci": [
+          0.5101091635454027,
+          1
+        ],
+        "f1": 0.888888888888889,
+        "fpr": 0.25,
+        "fpr_wilson_95ci": [
+          0.04558726080970055,
+          0.6993581574175981
+        ],
+        "fnr": 0.0
+      },
+      "0.6": {
+        "n": 8,
+        "tp": 4,
+        "fp": 1,
+        "tn": 3,
+        "fn": 0,
+        "accuracy": 0.875,
+        "precision": 0.8,
+        "precision_wilson_95ci": [
+          0.37553462976252533,
+          0.9637758913675698
+        ],
+        "recall": 1.0,
+        "recall_wilson_95ci": [
+          0.5101091635454027,
+          1
+        ],
+        "f1": 0.888888888888889,
+        "fpr": 0.25,
+        "fpr_wilson_95ci": [
+          0.04558726080970055,
+          0.6993581574175981
+        ],
+        "fnr": 0.0
+      },
+      "0.7": {
+        "n": 8,
+        "tp": 4,
+        "fp": 1,
+        "tn": 3,
+        "fn": 0,
+        "accuracy": 0.875,
+        "precision": 0.8,
+        "precision_wilson_95ci": [
+          0.37553462976252533,
+          0.9637758913675698
+        ],
+        "recall": 1.0,
+        "recall_wilson_95ci": [
+          0.5101091635454027,
+          1
+        ],
+        "f1": 0.888888888888889,
+        "fpr": 0.25,
+        "fpr_wilson_95ci": [
+          0.04558726080970055,
+          0.6993581574175981
+        ],
+        "fnr": 0.0
+      },
+      "0.8": {
+        "n": 8,
+        "tp": 4,
+        "fp": 1,
+        "tn": 3,
+        "fn": 0,
+        "accuracy": 0.875,
+        "precision": 0.8,
+        "precision_wilson_95ci": [
+          0.37553462976252533,
+          0.9637758913675698
+        ],
+        "recall": 1.0,
+        "recall_wilson_95ci": [
+          0.5101091635454027,
+          1
+        ],
+        "f1": 0.888888888888889,
+        "fpr": 0.25,
+        "fpr_wilson_95ci": [
+          0.04558726080970055,
+          0.6993581574175981
+        ],
+        "fnr": 0.0
+      },
+      "0.9": {
+        "n": 8,
+        "tp": 4,
+        "fp": 1,
+        "tn": 3,
+        "fn": 0,
+        "accuracy": 0.875,
+        "precision": 0.8,
+        "precision_wilson_95ci": [
+          0.37553462976252533,
+          0.9637758913675698
+        ],
+        "recall": 1.0,
+        "recall_wilson_95ci": [
+          0.5101091635454027,
+          1
+        ],
+        "f1": 0.888888888888889,
+        "fpr": 0.25,
+        "fpr_wilson_95ci": [
+          0.04558726080970055,
+          0.6993581574175981
+        ],
+        "fnr": 0.0
+      }
+    }
+  }
+}

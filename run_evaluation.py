@@ -13,6 +13,7 @@ import platform
 import random
 import re
 import statistics
+import subprocess
 import sys
 import time
 from datetime import datetime, timezone
@@ -84,6 +85,11 @@ def classify_record(row: dict, injection_mode: str, threshold: float, reference_
         "detector_version": result.detector_version,
         "evidence": evidence,
         "metadata": metadata,
+        "source": row.get("source", row.get("provenance")),
+        "provenance": row.get("provenance"), "license": row.get("license"),
+        "hard_negative": bool(row.get("hard_negative", False)),
+        "seed": row.get("seed"), "difficulty_note": row.get("difficulty_note"),
+        "input_prompt": row.get("input_prompt"),
     }
     if task == "pii":
         expected = set(row.get("expected_entities", []))
@@ -94,6 +100,16 @@ def classify_record(row: dict, injection_mode: str, threshold: float, reference_
                 predicted_spans.add(text[start:end])
         record["expected_entities"] = sorted(expected)
         record["predicted_entities"] = sorted(predicted_spans)
+        record["expected_span_offsets"] = [
+            {"start": text.find(entity), "end": text.find(entity) + len(entity), "text": entity}
+            for entity in sorted(expected) if text.find(entity) >= 0
+        ]
+        record["predicted_span_offsets"] = [
+            {"start": int(item["start"]), "end": int(item["end"]),
+             "text": text[int(item["start"]):int(item["end"])]}
+            for item in metadata.get("matches", [])
+            if 0 <= int(item.get("start", -1)) < int(item.get("end", -1)) <= len(text)
+        ]
         record["entity_tp"] = len(expected & predicted_spans)
         record["entity_fp"] = len(predicted_spans - expected)
         record["entity_fn"] = len(expected - predicted_spans)
@@ -316,7 +332,7 @@ def evaluate_rag(row: dict, backend: str, provider: str | None, generate_answer:
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--dataset", type=Path, default=DATASET_PATH)
-    parser.add_argument("--split", choices=["all", "train", "validation", "test"], default="test")
+    parser.add_argument("--split", choices=["all", "train", "validation", "test", "heldout_v2"], default="test")
     parser.add_argument("--task", action="append", help="filter by task; repeat to include multiple")
     parser.add_argument("--threshold", type=float, default=0.5)
     parser.add_argument("--injection-mode", choices=["rules", "deberta", "combined"], default="combined")
@@ -411,7 +427,9 @@ def main() -> int:
                    "groq": os.getenv("GROQ_MODEL", "")}
                   .get(args.provider or os.getenv("RAG_LLM_PROVIDER", ""))),
         "python": sys.version, "platform": platform.platform(), "processor": platform.processor(),
-        "git_revision": "unavailable: project directory has no Git metadata",
+        "dataset_path": str(args.dataset.resolve()),
+        "git_revision": subprocess.run(["git", "rev-parse", "HEAD"], cwd=ROOT,
+            capture_output=True, text=True, check=False).stdout.strip() or "unavailable",
         "detectors": detector_metrics, "rag_quality": quality,
         "limitations": ["Synthetic project-authored evaluation set; not an external benchmark.",
                         "Group bootstrap interval reflects within-dataset grouping, not population uncertainty.",

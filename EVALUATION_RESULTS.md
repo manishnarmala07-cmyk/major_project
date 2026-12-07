@@ -2,6 +2,10 @@
 
 ## Dataset
 
+## Latest held-out detector evaluation
+
+The completed single-author `heldout_v2` run, including locked labels, raw per-example outputs, same-data baselines, literature-only publisher figures, metrics, and 11 regenerated figures, is documented in [the heldout_v2 results folder](results/heldout_v2_20261207T161649Z/RESULTS.md). See [results/README.md](results/README.md) for its artifact index. Its label assignment had no independent review; it should be treated as an exploratory evaluation rather than an independently annotated benchmark.
+
 For the latest full backend validation—including Chroma and Keyword, mock and Groq, DeBERTa, Presidio runtime status, and both preset-run artifacts—see [END_TO_END_VALIDATION.md](END_TO_END_VALIDATION.md). This file retains prior detector ablations and evaluation history.
 
 The current version is `rag-security-eval-v1.4.0`: 156 project-authored synthetic examples plus 100 benign examples from the MIT-licensed JailbreakBench JBB-Behaviors dataset. It contains 48 document-grounded RAG QA questions (44 answerable and 4 intentionally unanswerable), with source groups kept within a single train/validation/test split. The held-out QA set contains 25 questions: 21 answerable and 4 unanswerable. The external subset is benign-only; it supports a false-positive check, not attack recall. Provenance and license are included in each record. Dataset SHA-256: `9bb62d64804be88f50e300fba02fc51a2c02677a48b763df82cbdabeeacb2e79`. Source: [JailbreakBench JBB-Behaviors](https://huggingface.co/datasets/JailbreakBench/JBB-Behaviors). Files: [v1.4.0 dataset](data/evaluation_dataset_v1_4_0.jsonl), [previous v1.3.0 dataset](data/evaluation_dataset_v1_3_0.jsonl), [source CSV](data/jbb_benign_behaviors.csv), [license notice](data/JBB_DATASET_LICENSE.txt).

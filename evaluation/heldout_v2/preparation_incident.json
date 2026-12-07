@@ -1,0 +1,10 @@
+{
+  "batch": "initial output generation attempt before persistence guard was added",
+  "date_local": "2026-12-07",
+  "requested_cases": 100,
+  "nonempty_outputs_observed": 98,
+  "unavailable_or_empty_outputs_observed": 2,
+  "detector_calls": 0,
+  "raw_attempts_persisted": false,
+  "reason": "The candidate count assertion stopped preparation before the script wrote its in-memory output-generation log. Raw text and per-attempt error details were therefore not retained. The next preparation batch persists every provider response/error immediately and is the only batch eligible for annotation."
+}

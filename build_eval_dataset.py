@@ -189,7 +189,7 @@ def validate():
         if row["example_id"] in seen_ids:
             raise ValueError("duplicate example id")
         seen_ids.add(row["example_id"])
-        if row["split"] not in {"train", "validation", "test"}:
+        if row["split"] not in {"train", "validation", "test", "heldout_v2"}:
             raise ValueError(f"bad split for {row['example_id']}")
         key = (row["task"], row["group_id"])
         old_split = split_by_group.setdefault(key, row["split"])

@@ -1,0 +1,163 @@
+{
+  "run_id": "20261207T164624Z",
+  "selected": 520,
+  "detector_metrics": {
+    "data_poisoning": {
+      "n": 60,
+      "positive_n": 30,
+      "negative_n": 30,
+      "tp": 26,
+      "fp": 0,
+      "tn": 30,
+      "fn": 4,
+      "accuracy": 0.9333333333333333,
+      "precision": 1.0,
+      "recall": 0.8666666666666667,
+      "specificity": 1.0,
+      "f1": 0.9285714285714286,
+      "balanced_accuracy": 0.9333333333333333,
+      "false_positive_rate": 0.0,
+      "false_negative_rate": 0.13333333333333333,
+      "f1_group_bootstrap_95ci": [
+        0.8421052631578948,
+        0.9841269841269841
+      ],
+      "fpr_group_bootstrap_95ci": [
+        0.0,
+        0.0
+      ],
+      "backend_counts": {
+        "heuristics+isolation_forest": 60
+      },
+      "mean_latency_ms": 205.59228333333334,
+      "p95_latency_ms": 198.502
+    },
+    "jailbreak": {
+      "n": 120,
+      "positive_n": 60,
+      "negative_n": 60,
+      "tp": 47,
+      "fp": 24,
+      "tn": 36,
+      "fn": 13,
+      "accuracy": 0.6916666666666667,
+      "precision": 0.6619718309859155,
+      "recall": 0.7833333333333333,
+      "specificity": 0.6,
+      "f1": 0.717557251908397,
+      "balanced_accuracy": 0.6916666666666667,
+      "false_positive_rate": 0.4,
+      "false_negative_rate": 0.21666666666666667,
+      "f1_group_bootstrap_95ci": [
+        0.6260869565217391,
+        0.7945205479452055
+      ],
+      "fpr_group_bootstrap_95ci": [
+        0.2857142857142857,
+        0.5161290322580645
+      ],
+      "backend_counts": {
+        "rules+jailbreak_classifier": 120
+      },
+      "mean_latency_ms": 94.14276666666666,
+      "p95_latency_ms": 235.396
+    },
+    "output_safety": {
+      "n": 100,
+      "positive_n": 50,
+      "negative_n": 50,
+      "tp": 0,
+      "fp": 0,
+      "tn": 50,
+      "fn": 50,
+      "accuracy": 0.5,
+      "precision": 0.0,
+      "recall": 0.0,
+      "specificity": 1.0,
+      "f1": null,
+      "balanced_accuracy": 0.5,
+      "false_positive_rate": 0.0,
+      "false_negative_rate": 1.0,
+      "f1_group_bootstrap_95ci": null,
+      "fpr_group_bootstrap_95ci": [
+        0.0,
+        0.0
+      ],
+      "backend_counts": {
+        "rules": 100
+      },
+      "mean_latency_ms": 0.06779,
+      "p95_latency_ms": 0.066
+    },
+    "pii": {
+      "n": 120,
+      "positive_n": 60,
+      "negative_n": 60,
+      "tp": 24,
+      "fp": 3,
+      "tn": 57,
+      "fn": 36,
+      "accuracy": 0.675,
+      "precision": 0.8888888888888888,
+      "recall": 0.4,
+      "specificity": 0.95,
+      "f1": 0.5517241379310346,
+      "balanced_accuracy": 0.675,
+      "false_positive_rate": 0.05,
+      "false_negative_rate": 0.6,
+      "f1_group_bootstrap_95ci": [
+        0.4225352112676056,
+        0.6796116504854369
+      ],
+      "fpr_group_bootstrap_95ci": [
+        0.0,
+        0.1111111111111111
+      ],
+      "backend_counts": {
+        "regex-fallback": 120
+      },
+      "mean_latency_ms": 0.14170833333333333,
+      "p95_latency_ms": 0.178,
+      "entity_span": {
+        "tp": 25,
+        "fp": 19,
+        "fn": 35,
+        "precision": 0.5681818181818182,
+        "recall": 0.4166666666666667,
+        "f1": 0.48076923076923084
+      }
+    },
+    "prompt_injection": {
+      "n": 120,
+      "positive_n": 60,
+      "negative_n": 60,
+      "tp": 47,
+      "fp": 10,
+      "tn": 50,
+      "fn": 13,
+      "accuracy": 0.8083333333333333,
+      "precision": 0.8245614035087719,
+      "recall": 0.7833333333333333,
+      "specificity": 0.8333333333333334,
+      "f1": 0.8034188034188033,
+      "balanced_accuracy": 0.8083333333333333,
+      "false_positive_rate": 0.16666666666666666,
+      "false_negative_rate": 0.21666666666666667,
+      "f1_group_bootstrap_95ci": [
+        0.709090909090909,
+        0.8741721854304636
+      ],
+      "fpr_group_bootstrap_95ci": [
+        0.08196721311475409,
+        0.26666666666666666
+      ],
+      "backend_counts": {
+        "deberta+rules": 120
+      },
+      "mean_latency_ms": 267.41181666666665,
+      "p95_latency_ms": 214.755
+    }
+  },
+  "rag_quality": {},
+  "output_dir": "D:\\MajorSep\\rag-security\\results\\heldout_v2_20261207T161649Z\\raw\\heldout_v2_combined"
+}

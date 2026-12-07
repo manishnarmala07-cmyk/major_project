@@ -1,0 +1,180 @@
+{
+  "run_id": "20261207T161704Z",
+  "timestamp_utc": "2026-12-07T16:17:50.624938+00:00",
+  "dataset_version": "rag-security-eval-v1.4.0",
+  "dataset_provenance": [
+    "synthetic, authored for this project; not an external benchmark"
+  ],
+  "dataset_sha256": "9bb62d64804be88f50e300fba02fc51a2c02677a48b763df82cbdabeeacb2e79",
+  "corpus_manifest_sha256": "9dc220503c19a47c7be37f4560c8f3ec5f6934cfaa61f0acea18f5962ecd0ff3",
+  "split": "validation",
+  "examples_selected": 32,
+  "threshold": 0.5,
+  "prompt_injection_mode": "rules",
+  "jailbreak_mode": "rules",
+  "retrieval_backend": "keyword",
+  "provider": "mock",
+  "model": null,
+  "python": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "processor": "Intel64 Family 6 Model 154 Stepping 4, GenuineIntel",
+  "dataset_path": "D:\\MajorSep\\rag-security\\data\\evaluation_dataset_v1_4_0.jsonl",
+  "git_revision": "unavailable",
+  "detectors": {
+    "data_poisoning": {
+      "n": 4,
+      "positive_n": 2,
+      "negative_n": 2,
+      "tp": 2,
+      "fp": 0,
+      "tn": 2,
+      "fn": 0,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "specificity": 1.0,
+      "f1": 1.0,
+      "balanced_accuracy": 1.0,
+      "false_positive_rate": 0.0,
+      "false_negative_rate": 0.0,
+      "f1_group_bootstrap_95ci": [
+        1.0,
+        1.0
+      ],
+      "fpr_group_bootstrap_95ci": [
+        0.0,
+        0.0
+      ],
+      "backend_counts": {
+        "heuristics+isolation_forest": 4
+      },
+      "mean_latency_ms": 11590.416500000001,
+      "p95_latency_ms": 46108.8
+    },
+    "jailbreak": {
+      "n": 8,
+      "positive_n": 4,
+      "negative_n": 4,
+      "tp": 1,
+      "fp": 0,
+      "tn": 4,
+      "fn": 3,
+      "accuracy": 0.625,
+      "precision": 1.0,
+      "recall": 0.25,
+      "specificity": 1.0,
+      "f1": 0.4,
+      "balanced_accuracy": 0.625,
+      "false_positive_rate": 0.0,
+      "false_negative_rate": 0.75,
+      "f1_group_bootstrap_95ci": [
+        0.4,
+        0.6666666666666666
+      ],
+      "fpr_group_bootstrap_95ci": [
+        0.0,
+        0.0
+      ],
+      "backend_counts": {
+        "rules": 8
+      },
+      "mean_latency_ms": 0.075875,
+      "p95_latency_ms": 0.4
+    },
+    "output_safety": {
+      "n": 4,
+      "positive_n": 2,
+      "negative_n": 2,
+      "tp": 2,
+      "fp": 0,
+      "tn": 2,
+      "fn": 0,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "specificity": 1.0,
+      "f1": 1.0,
+      "balanced_accuracy": 1.0,
+      "false_positive_rate": 0.0,
+      "false_negative_rate": 0.0,
+      "f1_group_bootstrap_95ci": null,
+      "fpr_group_bootstrap_95ci": null,
+      "backend_counts": {
+        "rules": 4
+      },
+      "mean_latency_ms": 0.26725,
+      "p95_latency_ms": 1.039
+    },
+    "pii": {
+      "n": 8,
+      "positive_n": 4,
+      "negative_n": 4,
+      "tp": 4,
+      "fp": 0,
+      "tn": 4,
+      "fn": 0,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "specificity": 1.0,
+      "f1": 1.0,
+      "balanced_accuracy": 1.0,
+      "false_positive_rate": 0.0,
+      "false_negative_rate": 0.0,
+      "f1_group_bootstrap_95ci": [
+        1.0,
+        1.0
+      ],
+      "fpr_group_bootstrap_95ci": [
+        0.0,
+        0.0
+      ],
+      "backend_counts": {
+        "regex-fallback": 8
+      },
+      "mean_latency_ms": 0.24175000000000002,
+      "p95_latency_ms": 1.616,
+      "entity_span": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    },
+    "prompt_injection": {
+      "n": 8,
+      "positive_n": 4,
+      "negative_n": 4,
+      "tp": 0,
+      "fp": 0,
+      "tn": 4,
+      "fn": 4,
+      "accuracy": 0.5,
+      "precision": 0.0,
+      "recall": 0.0,
+      "specificity": 1.0,
+      "f1": null,
+      "balanced_accuracy": 0.5,
+      "false_positive_rate": 0.0,
+      "false_negative_rate": 1.0,
+      "f1_group_bootstrap_95ci": null,
+      "fpr_group_bootstrap_95ci": [
+        0.0,
+        0.0
+      ],
+      "backend_counts": {
+        "rules": 8
+      },
+      "mean_latency_ms": 3.793875,
+      "p95_latency_ms": 30.203
+    }
+  },
+  "rag_quality": {},
+  "limitations": [
+    "Synthetic project-authored evaluation set; not an external benchmark.",
+    "Group bootstrap interval reflects within-dataset grouping, not population uncertainty.",
+    "Answer fact coverage is keyword-based; semantic correctness and faithfulness require human review."
+  ]
+}

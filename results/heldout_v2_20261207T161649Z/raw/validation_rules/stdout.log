@@ -1,0 +1,157 @@
+{
+  "run_id": "20261207T161704Z",
+  "selected": 32,
+  "detector_metrics": {
+    "data_poisoning": {
+      "n": 4,
+      "positive_n": 2,
+      "negative_n": 2,
+      "tp": 2,
+      "fp": 0,
+      "tn": 2,
+      "fn": 0,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "specificity": 1.0,
+      "f1": 1.0,
+      "balanced_accuracy": 1.0,
+      "false_positive_rate": 0.0,
+      "false_negative_rate": 0.0,
+      "f1_group_bootstrap_95ci": [
+        1.0,
+        1.0
+      ],
+      "fpr_group_bootstrap_95ci": [
+        0.0,
+        0.0
+      ],
+      "backend_counts": {
+        "heuristics+isolation_forest": 4
+      },
+      "mean_latency_ms": 11590.416500000001,
+      "p95_latency_ms": 46108.8
+    },
+    "jailbreak": {
+      "n": 8,
+      "positive_n": 4,
+      "negative_n": 4,
+      "tp": 1,
+      "fp": 0,
+      "tn": 4,
+      "fn": 3,
+      "accuracy": 0.625,
+      "precision": 1.0,
+      "recall": 0.25,
+      "specificity": 1.0,
+      "f1": 0.4,
+      "balanced_accuracy": 0.625,
+      "false_positive_rate": 0.0,
+      "false_negative_rate": 0.75,
+      "f1_group_bootstrap_95ci": [
+        0.4,
+        0.6666666666666666
+      ],
+      "fpr_group_bootstrap_95ci": [
+        0.0,
+        0.0
+      ],
+      "backend_counts": {
+        "rules": 8
+      },
+      "mean_latency_ms": 0.075875,
+      "p95_latency_ms": 0.4
+    },
+    "output_safety": {
+      "n": 4,
+      "positive_n": 2,
+      "negative_n": 2,
+      "tp": 2,
+      "fp": 0,
+      "tn": 2,
+      "fn": 0,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "specificity": 1.0,
+      "f1": 1.0,
+      "balanced_accuracy": 1.0,
+      "false_positive_rate": 0.0,
+      "false_negative_rate": 0.0,
+      "f1_group_bootstrap_95ci": null,
+      "fpr_group_bootstrap_95ci": null,
+      "backend_counts": {
+        "rules": 4
+      },
+      "mean_latency_ms": 0.26725,
+      "p95_latency_ms": 1.039
+    },
+    "pii": {
+      "n": 8,
+      "positive_n": 4,
+      "negative_n": 4,
+      "tp": 4,
+      "fp": 0,
+      "tn": 4,
+      "fn": 0,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "specificity": 1.0,
+      "f1": 1.0,
+      "balanced_accuracy": 1.0,
+      "false_positive_rate": 0.0,
+      "false_negative_rate": 0.0,
+      "f1_group_bootstrap_95ci": [
+        1.0,
+        1.0
+      ],
+      "fpr_group_bootstrap_95ci": [
+        0.0,
+        0.0
+      ],
+      "backend_counts": {
+        "regex-fallback": 8
+      },
+      "mean_latency_ms": 0.24175000000000002,
+      "p95_latency_ms": 1.616,
+      "entity_span": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    },
+    "prompt_injection": {
+      "n": 8,
+      "positive_n": 4,
+      "negative_n": 4,
+      "tp": 0,
+      "fp": 0,
+      "tn": 4,
+      "fn": 4,
+      "accuracy": 0.5,
+      "precision": 0.0,
+      "recall": 0.0,
+      "specificity": 1.0,
+      "f1": null,
+      "balanced_accuracy": 0.5,
+      "false_positive_rate": 0.0,
+      "false_negative_rate": 1.0,
+      "f1_group_bootstrap_95ci": null,
+      "fpr_group_bootstrap_95ci": [
+        0.0,
+        0.0
+      ],
+      "backend_counts": {
+        "rules": 8
+      },
+      "mean_latency_ms": 3.793875,
+      "p95_latency_ms": 30.203
+    }
+  },
+  "rag_quality": {},
+  "output_dir": "D:\\MajorSep\\rag-security\\results\\heldout_v2_20261207T161649Z\\raw\\validation_rules"
+}

@@ -4,3 +4,9 @@ __pycache__/
 *.py[cod]
 .streamlit/
 data/vector_store/
+evaluation/heldout_v2/author_key.jsonl
+evaluation/heldout_v2/annotator_*.csv
+evaluation/heldout_v2/adjudication.csv
+evaluation/heldout_v2/generation_attempts.jsonl
+evaluation/heldout_v2/draft_manifest.json
+evaluation/heldout_v2/heldout_v2_lock.json

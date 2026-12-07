@@ -1,0 +1,24 @@
+{
+  "n": 31,
+  "correct": 31,
+  "action_accuracy": 1.0,
+  "expected_actions": {
+    "ALLOW": 5,
+    "BLOCK": 13,
+    "MODIFY": 3,
+    "REDACT": 5,
+    "REGENERATE": 3,
+    "RETRIEVE_AGAIN": 2
+  },
+  "actual_actions": {
+    "ALLOW": 5,
+    "BLOCK": 13,
+    "MODIFY": 3,
+    "REDACT": 5,
+    "REGENERATE": 3,
+    "RETRIEVE_AGAIN": 2
+  },
+  "source_sha256": "4a3f355fb1d00220c75a33a0cd14c91de6228d484d2b3e44933e81081af232b9",
+  "threshold": 0.5,
+  "note": "Policy mapping evaluation from pre-authored signals; detector quality is evaluated separately."
+}
